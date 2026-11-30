@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T12:24:24+09:00",
+  "generated_at": "2026-11-30T11:48:47+09:00",
   "sources": {
     "hammers": {
-      "checked_at": "2026-11-28T12:24:04+09:00",
+      "checked_at": "2026-11-30T11:48:29+09:00",
       "listing_status": "ok",
       "status": "ok",
       "discovered_count": 16,
-      "new_url_count": 1,
-      "article_attempted": 1,
-      "article_succeeded": 1,
+      "new_url_count": 0,
+      "article_attempted": 0,
+      "article_succeeded": 0,
       "article_failed": 0,
       "unresolved_url_count": 0,
       "latest_discovered_article_date": "2026-11-27",
@@ -17,21 +17,21 @@
       "latest_article_date": "2026-11-27"
     },
     "ms": {
-      "checked_at": "2026-11-28T12:24:13+09:00",
+      "checked_at": "2026-11-30T11:48:38+09:00",
       "listing_status": "ok",
       "status": "ok",
-      "discovered_count": 37,
-      "new_url_count": 0,
-      "article_attempted": 0,
-      "article_succeeded": 0,
+      "discovered_count": 38,
+      "new_url_count": 1,
+      "article_attempted": 1,
+      "article_succeeded": 1,
       "article_failed": 0,
       "unresolved_url_count": 0,
-      "latest_discovered_article_date": "2026-11-14",
+      "latest_discovered_article_date": "2026-11-30",
       "listing_regressed": false,
-      "latest_article_date": "2026-11-14"
+      "latest_article_date": "2026-11-30"
     },
     "290": {
-      "checked_at": "2026-11-28T12:24:20+09:00",
+      "checked_at": "2026-11-30T11:48:45+09:00",
       "listing_status": "ok",
       "status": "ok",
       "discovered_count": 18,
