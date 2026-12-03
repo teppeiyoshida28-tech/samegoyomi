@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T01:58:57.266547+09:00",
+  "generated_at": "2026-12-04T06:04:28.657860+09:00",
   "coverage": {
-    "start": "2026-12-03",
-    "end": "2027-06-03",
+    "start": "2026-12-04",
+    "end": "2027-06-04",
     "days": 183,
     "complete": true
   },
@@ -11,13 +11,13 @@
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
   "kuroshio": {
     "schema_version": 2,
-    "retrieved_at": "2026-12-03T01:58:57+09:00",
-    "updated": "2026-12-03",
-    "issued_on": "2026-11-25",
-    "valid_from": "2026-11-25",
-    "valid_until": "2027-01-22",
+    "retrieved_at": "2026-12-04T06:04:28+09:00",
+    "updated": "2026-12-04",
+    "issued_on": "2026-12-03",
+    "valid_from": "2026-12-03",
+    "valid_until": "2027-01-30",
     "source": "JAMSTEC 黒潮親潮ウォッチ 長期予測",
-    "source_url": "https://www.jamstec.go.jp/aplinfo/kowatch/?p=16383",
+    "source_url": "https://www.jamstec.go.jp/aplinfo/kowatch/?p=16405",
     "source_status": "available",
     "status": "unknown",
     "score": null,
@@ -98,42 +98,6 @@
   },
   "tide_note": "潮位は主要8分潮の調和近似による天文潮の参考値。風・気圧等の気象効果は含めず、将来期間の独立した精度検証は未実施。下げ因子=「朝(8時)に下げ進行中×昼まで継続」。未明からの下げは加点、8-9時下げ止まりは低評価。流れのタイムラグを考慮し昼過ぎ以降の下げは要求しない。",
   "days": [
-    {
-      "date": "2026-12-03",
-      "weekday": 3,
-      "moon_age": 23.8,
-      "lunar_day": 24,
-      "tide_name": "長潮",
-      "phase_icon": "🌗",
-      "phase_name": "下弦",
-      "tide_curve": [
-        -0.09,
-        -0.03,
-        0.09,
-        0.25,
-        0.41,
-        0.55,
-        0.62,
-        0.61,
-        0.52,
-        0.37,
-        0.21
-      ],
-      "ebb_m": 0.0,
-      "morning_ebb_m": -0.53,
-      "predawn_ebb_m": -0.17,
-      "stop_h": 6,
-      "rise_m": 0.53,
-      "flow_label": "上げ主体",
-      "flow_type": "flood",
-      "f_month": 0.491,
-      "f_moon": 0.434,
-      "f_ebb": 0.0,
-      "f_kuroshio": null,
-      "kuroshio_known": false,
-      "kuroshio_state": "unassessed",
-      "aim_score": 35.9
-    },
     {
       "date": "2026-12-04",
       "weekday": 4,
@@ -1971,7 +1935,7 @@
       "f_ebb": 0.406,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 36.2,
       "is_top": true
     },
@@ -2008,7 +1972,7 @@
       "f_ebb": 0.493,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 35.0
     },
     {
@@ -2044,7 +2008,7 @@
       "f_ebb": 0.565,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 40.9,
       "is_top": true
     },
@@ -2081,7 +2045,7 @@
       "f_ebb": 0.565,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 33.1
     },
     {
@@ -2117,7 +2081,7 @@
       "f_ebb": 0.5,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 31.7
     },
     {
@@ -2153,7 +2117,7 @@
       "f_ebb": 0.391,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 32.6
     },
     {
@@ -2189,7 +2153,7 @@
       "f_ebb": 0.254,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 26.6
     },
     {
@@ -2225,7 +2189,7 @@
       "f_ebb": 0.116,
       "f_kuroshio": null,
       "kuroshio_known": false,
-      "kuroshio_state": "outside_period",
+      "kuroshio_state": "unassessed",
       "aim_score": 29.3
     },
     {
@@ -6630,8 +6594,7 @@
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 49.7,
-      "is_top": true
+      "aim_score": 49.7
     },
     {
       "date": "2027-06-02",
@@ -6705,6 +6668,43 @@
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
       "aim_score": 60.3,
+      "is_top": true
+    },
+    {
+      "date": "2027-06-04",
+      "weekday": 4,
+      "moon_age": 28.7,
+      "lunar_day": 29,
+      "tide_name": "大潮",
+      "phase_icon": "🌑",
+      "phase_name": "新月",
+      "tide_curve": [
+        0.31,
+        -0.03,
+        -0.38,
+        -0.64,
+        -0.76,
+        -0.72,
+        -0.52,
+        -0.2,
+        0.16,
+        0.49,
+        0.74
+      ],
+      "ebb_m": 0.63,
+      "morning_ebb_m": 0.14,
+      "predawn_ebb_m": 0.98,
+      "stop_h": 10,
+      "rise_m": 0.0,
+      "flow_label": "動き小",
+      "flow_type": "slack",
+      "f_month": 0.821,
+      "f_moon": 1.0,
+      "f_ebb": 0.457,
+      "f_kuroshio": null,
+      "kuroshio_known": false,
+      "kuroshio_state": "outside_period",
+      "aim_score": 70.2,
       "is_top": true
     }
   ]
