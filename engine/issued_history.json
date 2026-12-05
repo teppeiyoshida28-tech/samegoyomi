@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-04T06:04:40.324311+09:00",
+ "generated_at": "2026-12-05T11:58:21.817182+09:00",
  "evaluation_type": "issued",
  "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
  "method": "保存した発表時点の予報を評価。同じ対象日・予測日数では最初の発表を採用。未観測は採点しません。",
  "by_lead": {
   "0": {
-   "n_days": 5,
-   "n_evaluated": 3,
+   "n_days": 6,
+   "n_evaluated": 4,
    "n_no_report": 2,
    "n_seen_days": 3,
-   "n_unknown_seen": 0,
+   "n_unknown_seen": 1,
    "n_size_days": 3,
    "n_tier_days": 3,
    "seen_hit_rate": 0.6667,
@@ -151,17 +151,17 @@
    "size_exact_rate": 0.6667,
    "size_within1_rate": 0.6667,
    "size_correlation": -0.9707,
-   "visibility_mae_m": 2.6,
-   "water_temp_mae_c": 1.1667,
+   "visibility_mae_m": 2.25,
+   "water_temp_mae_c": 1.175,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
   "1": {
-   "n_days": 18,
-   "n_evaluated": 12,
+   "n_days": 19,
+   "n_evaluated": 13,
    "n_no_report": 6,
    "n_seen_days": 10,
-   "n_unknown_seen": 2,
+   "n_unknown_seen": 3,
    "n_size_days": 10,
    "n_tier_days": 10,
    "seen_hit_rate": 0.9,
@@ -313,8 +313,8 @@
    "size_exact_rate": 0.6,
    "size_within1_rate": 0.9,
    "size_correlation": 0.2458,
-   "visibility_mae_m": 4.49,
-   "water_temp_mae_c": 0.9,
+   "visibility_mae_m": 4.1909,
+   "water_temp_mae_c": 0.9182,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
@@ -638,11 +638,11 @@
    "point_top3_hit_rate": null
   },
   "4": {
-   "n_days": 17,
-   "n_evaluated": 13,
+   "n_days": 18,
+   "n_evaluated": 14,
    "n_no_report": 4,
    "n_seen_days": 12,
-   "n_unknown_seen": 1,
+   "n_unknown_seen": 2,
    "n_size_days": 12,
    "n_tier_days": 12,
    "seen_hit_rate": 1.0,
@@ -794,8 +794,8 @@
    "size_exact_rate": 0.3333,
    "size_within1_rate": 1,
    "size_correlation": -0.2426,
-   "visibility_mae_m": 4.3769,
-   "water_temp_mae_c": 1.0231,
+   "visibility_mae_m": 4.6857,
+   "water_temp_mae_c": 1.1571,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
@@ -962,11 +962,11 @@
    "point_top3_hit_rate": null
   },
   "6": {
-   "n_days": 16,
-   "n_evaluated": 12,
+   "n_days": 17,
+   "n_evaluated": 13,
    "n_no_report": 4,
    "n_seen_days": 10,
-   "n_unknown_seen": 2,
+   "n_unknown_seen": 3,
    "n_size_days": 10,
    "n_tier_days": 10,
    "seen_hit_rate": 1.0,
@@ -1118,17 +1118,17 @@
    "size_exact_rate": 0.2,
    "size_within1_rate": 1,
    "size_correlation": -0.4294,
-   "visibility_mae_m": 3.65,
-   "water_temp_mae_c": 1.02,
+   "visibility_mae_m": 4.1727,
+   "water_temp_mae_c": 1.1909,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
   "7": {
-   "n_days": 15,
-   "n_evaluated": 12,
+   "n_days": 16,
+   "n_evaluated": 13,
    "n_no_report": 3,
    "n_seen_days": 8,
-   "n_unknown_seen": 4,
+   "n_unknown_seen": 5,
    "n_size_days": 8,
    "n_tier_days": 8,
    "seen_hit_rate": 1.0,
@@ -1275,8 +1275,8 @@
    "size_exact_rate": 0.25,
    "size_within1_rate": 1,
    "size_correlation": -0.7049,
-   "visibility_mae_m": 3.4,
-   "water_temp_mae_c": 1.17,
+   "visibility_mae_m": 3.7455,
+   "water_temp_mae_c": 1.3364,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
@@ -12888,6 +12888,475 @@
    "issued_at": "2026-11-25T13:25:07.046656+09:00",
    "model_version": "2026-11-fresh-inputs-v2",
    "actual": null
+  },
+  {
+   "date": "2026-12-04",
+   "lead_days": 0,
+   "predicted": {
+    "seen_probability": 0.9132,
+    "large_probability": 0.3934,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.08,
+    "size_label": "中群(50前後)",
+    "count_est": 67,
+    "visibility_m": 6.2,
+    "water_temp": 15.8,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "E",
+    "tier_label": "✕ 濁り/目撃なし",
+    "points": [
+     "jab_ne",
+     "zabu_ne",
+     "cliff_rock"
+    ],
+    "avg_anomaly": -5.08,
+    "avg_current_kmh": 0.63,
+    "max_wave": 1.7,
+    "max_wind": 8.0,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [
+      "2026-12-02"
+     ],
+     "latest_date": "2026-12-02",
+     "age_days": 2.0
+    },
+    "score": 27.4
+   },
+   "recommendation": {
+    "best_point": "jab_ne",
+    "best_point_score": 0.454,
+    "best_point_evidence": {
+     "stats_key": "jab_ne",
+     "tide_name": {
+      "name": "若潮",
+      "rate": 1.0,
+      "n": 75
+     },
+     "month": {
+      "month": 12,
+      "rate": 1.0,
+      "n": 67
+     },
+     "flow": {
+      "flow": "down",
+      "rate": 0.9808,
+      "n": 781
+     }
+    },
+    "top3_points": [
+     {
+      "point": "jab_ne",
+      "score": 0.454
+     },
+     {
+      "point": "zabu_ne",
+      "score": 0.451
+     },
+     {
+      "point": "cliff_rock",
+      "score": 0.433
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9741379310344828,
+    "persistence": null,
+    "seasonal_large": 0.40707964601769914
+   },
+   "issued_at": "2026-12-04T06:04:40.298009+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": null,
+    "hammer_size": null,
+    "size_num": null,
+    "hammer_points": [],
+    "visibility_hi": 5.0,
+    "visibility": "3-5m",
+    "water_temp_mean": 17.0,
+    "water_temp": "17-17℃",
+    "tier": null,
+    "tier_label": "観測不足",
+    "shops_reporting": [
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "lead_days": 1,
+   "predicted": {
+    "seen_probability": 0.8975,
+    "large_probability": 0.3683,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.0,
+    "size_label": "中群(50前後)",
+    "count_est": 60,
+    "visibility_m": 6.2,
+    "water_temp": 15.9,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "E",
+    "tier_label": "✕ 濁り/目撃なし",
+    "points": [
+     "jab_ne",
+     "zabu_ne",
+     "cliff_rock"
+    ],
+    "avg_anomaly": -4.94,
+    "avg_current_kmh": 0.36,
+    "max_wave": 1.62,
+    "max_wind": 9.3,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [
+      "2026-12-02"
+     ],
+     "latest_date": "2026-12-02",
+     "age_days": 2.0
+    },
+    "score": 27.0
+   },
+   "recommendation": {
+    "best_point": "jab_ne",
+    "best_point_score": 0.454,
+    "best_point_evidence": {
+     "stats_key": "jab_ne",
+     "tide_name": {
+      "name": "若潮",
+      "rate": 1.0,
+      "n": 75
+     },
+     "month": {
+      "month": 12,
+      "rate": 1.0,
+      "n": 67
+     },
+     "flow": {
+      "flow": "down",
+      "rate": 0.9808,
+      "n": 781
+     }
+    },
+    "top3_points": [
+     {
+      "point": "jab_ne",
+      "score": 0.454
+     },
+     {
+      "point": "zabu_ne",
+      "score": 0.452
+     },
+     {
+      "point": "cliff_rock",
+      "score": 0.431
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9741379310344828,
+    "persistence": null,
+    "seasonal_large": 0.40707964601769914
+   },
+   "issued_at": "2026-12-03T01:56:04.738402+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": null,
+    "hammer_size": null,
+    "size_num": null,
+    "hammer_points": [],
+    "visibility_hi": 5.0,
+    "visibility": "3-5m",
+    "water_temp_mean": 17.0,
+    "water_temp": "17-17℃",
+    "tier": null,
+    "tier_label": "観測不足",
+    "shops_reporting": [
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "lead_days": 4,
+   "predicted": {
+    "seen_probability": 0.9311,
+    "large_probability": 0.4301,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.09,
+    "size_label": "中群(50前後)",
+    "count_est": 68,
+    "visibility_m": 13.7,
+    "water_temp": 19.9,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "higashi_ne",
+     "kabe_ne",
+     "view_point"
+    ],
+    "avg_anomaly": -0.94,
+    "avg_current_kmh": 0.31,
+    "max_wave": 1.54,
+    "max_wind": 8.7,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-11-30",
+     "age_days": 4.0
+    },
+    "score": 49.5
+   },
+   "recommendation": {
+    "best_point": "higashi_ne",
+    "best_point_score": 0.771,
+    "best_point_evidence": {
+     "stats_key": "kame_ne",
+     "tide_name": {
+      "name": "若潮",
+      "rate": 0.9923,
+      "n": 130
+     },
+     "month": {
+      "month": 12,
+      "rate": 0.9462,
+      "n": 93
+     },
+     "flow": {
+      "flow": "up",
+      "rate": 0.951,
+      "n": 245
+     }
+    },
+    "top3_points": [
+     {
+      "point": "higashi_ne",
+      "score": 0.771
+     },
+     {
+      "point": "kabe_ne",
+      "score": 0.708
+     },
+     {
+      "point": "view_point",
+      "score": 0.641
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9741379310344828,
+    "persistence": null,
+    "seasonal_large": 0.40707964601769914
+   },
+   "issued_at": "2026-11-30T11:49:08.820427+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": null,
+    "hammer_size": null,
+    "size_num": null,
+    "hammer_points": [],
+    "visibility_hi": 5.0,
+    "visibility": "3-5m",
+    "water_temp_mean": 17.0,
+    "water_temp": "17-17℃",
+    "tier": null,
+    "tier_label": "観測不足",
+    "shops_reporting": [
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "lead_days": 6,
+   "predicted": {
+    "seen_probability": 0.9599,
+    "large_probability": 0.5553,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.38,
+    "size_label": "中群(50前後)",
+    "count_est": 94,
+    "visibility_m": 14.4,
+    "water_temp": 19.9,
+    "weather_risk": 0.0,
+    "sea_status": "海況基準内・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "higashi_ne",
+     "kita_ne",
+     "A_point"
+    ],
+    "avg_anomaly": -0.94,
+    "avg_current_kmh": 1.47,
+    "max_wave": 1.02,
+    "max_wind": 6.8,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-11-27",
+     "age_days": 7.0
+    },
+    "score": 51.2
+   },
+   "recommendation": {
+    "best_point": "higashi_ne",
+    "best_point_score": 0.474,
+    "best_point_evidence": {
+     "stats_key": "kame_ne",
+     "tide_name": {
+      "name": "若潮",
+      "rate": 0.9923,
+      "n": 130
+     },
+     "month": {
+      "month": 12,
+      "rate": 0.9462,
+      "n": 93
+     },
+     "flow": {
+      "flow": "up",
+      "rate": 0.951,
+      "n": 245
+     }
+    },
+    "top3_points": [
+     {
+      "point": "higashi_ne",
+      "score": 0.474
+     },
+     {
+      "point": "kita_ne",
+      "score": 0.46
+     },
+     {
+      "point": "A_point",
+      "score": 0.452
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9741379310344828,
+    "persistence": 1.0,
+    "seasonal_large": 0.40707964601769914
+   },
+   "issued_at": "2026-11-28T12:24:48.492162+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": null,
+    "hammer_size": null,
+    "size_num": null,
+    "hammer_points": [],
+    "visibility_hi": 5.0,
+    "visibility": "3-5m",
+    "water_temp_mean": 17.0,
+    "water_temp": "17-17℃",
+    "tier": null,
+    "tier_label": "観測不足",
+    "shops_reporting": [
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "lead_days": 7,
+   "predicted": {
+    "seen_probability": 0.9497,
+    "large_probability": 0.4694,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.22,
+    "size_label": "中群(50前後)",
+    "count_est": 80,
+    "visibility_m": 12.2,
+    "water_temp": 20.0,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "higashi_ne",
+     "kita_ne",
+     "kabe_ne"
+    ],
+    "avg_anomaly": -0.84,
+    "avg_current_kmh": 0.81,
+    "max_wave": 1.4,
+    "max_wind": 11.5,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-11-23",
+     "age_days": 11.0
+    },
+    "score": 49.5
+   },
+   "recommendation": {
+    "best_point": "higashi_ne",
+    "best_point_score": 0.639,
+    "best_point_evidence": {
+     "stats_key": "kame_ne",
+     "tide_name": {
+      "name": "若潮",
+      "rate": 0.9923,
+      "n": 130
+     },
+     "month": {
+      "month": 12,
+      "rate": 0.9462,
+      "n": 93
+     },
+     "flow": {
+      "flow": "up",
+      "rate": 0.951,
+      "n": 245
+     }
+    },
+    "top3_points": [
+     {
+      "point": "higashi_ne",
+      "score": 0.639
+     },
+     {
+      "point": "kita_ne",
+      "score": 0.53
+     },
+     {
+      "point": "kabe_ne",
+      "score": 0.521
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9741379310344828,
+    "persistence": null,
+    "seasonal_large": 0.40707964601769914
+   },
+   "issued_at": "2026-11-27T12:42:56.518878+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": null,
+    "hammer_size": null,
+    "size_num": null,
+    "hammer_points": [],
+    "visibility_hi": 5.0,
+    "visibility": "3-5m",
+    "water_temp_mean": 17.0,
+    "water_temp": "17-17℃",
+    "tier": null,
+    "tier_label": "観測不足",
+    "shops_reporting": [
+     "hammers"
+    ]
+   }
   }
  ]
 }
