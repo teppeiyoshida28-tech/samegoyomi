@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:58:14+09:00",
+  "generated_at": "2026-12-06T11:30:42+09:00",
   "sources": {
     "hammers": {
-      "checked_at": "2026-12-05T11:57:54+09:00",
+      "checked_at": "2026-12-06T11:30:24+09:00",
       "listing_status": "ok",
       "status": "ok",
       "discovered_count": 16,
-      "new_url_count": 1,
-      "article_attempted": 1,
-      "article_succeeded": 1,
+      "new_url_count": 0,
+      "article_attempted": 0,
+      "article_succeeded": 0,
       "article_failed": 0,
       "unresolved_url_count": 0,
       "latest_discovered_article_date": "2026-12-04",
@@ -17,7 +17,7 @@
       "latest_article_date": "2026-12-04"
     },
     "ms": {
-      "checked_at": "2026-12-05T11:58:04+09:00",
+      "checked_at": "2026-12-06T11:30:33+09:00",
       "listing_status": "ok",
       "status": "ok",
       "discovered_count": 38,
@@ -31,18 +31,18 @@
       "latest_article_date": "2026-11-30"
     },
     "290": {
-      "checked_at": "2026-12-05T11:58:11+09:00",
+      "checked_at": "2026-12-06T11:30:39+09:00",
       "listing_status": "ok",
       "status": "ok",
       "discovered_count": 18,
-      "new_url_count": 0,
-      "article_attempted": 0,
-      "article_succeeded": 0,
+      "new_url_count": 1,
+      "article_attempted": 1,
+      "article_succeeded": 1,
       "article_failed": 0,
       "unresolved_url_count": 0,
-      "latest_discovered_article_date": "2026-11-23",
+      "latest_discovered_article_date": "2026-12-05",
       "listing_regressed": false,
-      "latest_article_date": "2026-11-23"
+      "latest_article_date": "2026-12-05"
     }
   }
 }

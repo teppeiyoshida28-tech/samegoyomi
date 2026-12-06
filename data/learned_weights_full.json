@@ -1,19 +1,19 @@
 {
-  "trained_at": "2026-12-05T11:58:16.310913+09:00",
-  "n_records": 1896,
+  "trained_at": "2026-12-06T11:30:44.922412+09:00",
+  "n_records": 1897,
   "source": "phase1 full logs (hammers+ms+290 partial)",
-  "bias": 0.7582532303464108,
+  "bias": 0.7578242146002583,
   "raw_weights": {
-    "f_sst_anomaly": 0.028909072604053853,
-    "f_visibility": 0.07218824031705544,
-    "f_tropical": 0.013411645570735532,
-    "f_recent_actual": 0.0015485948861692766
+    "f_sst_anomaly": 0.02892977743194309,
+    "f_visibility": 0.07247919577743728,
+    "f_tropical": 0.013438860421972197,
+    "f_recent_actual": 0.0017311133429006153
   },
   "normalized_weights": {
-    "f_sst_anomaly": 0.24909255591398996,
-    "f_visibility": 0.6220038094541699,
-    "f_tropical": 0.11556029901002746,
-    "f_recent_actual": 0.013343335621812632
+    "f_sst_anomaly": 0.24815610522140263,
+    "f_visibility": 0.6217177085451332,
+    "f_tropical": 0.11527690694392882,
+    "f_recent_actual": 0.014849279289535331
   },
-  "mae": 0.13939368330980906
+  "mae": 0.13933818863728262
 }
