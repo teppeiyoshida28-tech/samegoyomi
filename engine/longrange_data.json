@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T11:36:23.049811+09:00",
+  "generated_at": "2026-12-07T11:44:30.010699+09:00",
   "coverage": {
-    "start": "2026-12-06",
-    "end": "2027-06-06",
+    "start": "2026-12-07",
+    "end": "2027-06-07",
     "days": 183,
     "complete": true
   },
@@ -11,8 +11,8 @@
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
   "kuroshio": {
     "schema_version": 2,
-    "retrieved_at": "2026-12-06T11:36:22+09:00",
-    "updated": "2026-12-06",
+    "retrieved_at": "2026-12-07T11:44:29+09:00",
+    "updated": "2026-12-07",
     "issued_on": "2026-12-03",
     "valid_from": "2026-12-03",
     "valid_until": "2027-01-30",
@@ -60,9 +60,9 @@
     "11": 3.29,
     "12": 3.44,
     "13": 3.44,
-    "14": 3.39,
-    "15": 3.39,
-    "16": 3.27,
+    "14": 3.33,
+    "15": 3.33,
+    "16": 3.21,
     "17": 3.41,
     "18": 3.14,
     "19": 3.15,
@@ -99,42 +99,6 @@
   "tide_note": "潮位は主要8分潮の調和近似による天文潮の参考値。風・気圧等の気象効果は含めず、将来期間の独立した精度検証は未実施。下げ因子=「朝(8時)に下げ進行中×昼まで継続」。未明からの下げは加点、8-9時下げ止まりは低評価。流れのタイムラグを考慮し昼過ぎ以降の下げは要求しない。",
   "days": [
     {
-      "date": "2026-12-06",
-      "weekday": 6,
-      "moon_age": 26.8,
-      "lunar_day": 27,
-      "tide_name": "中潮",
-      "phase_icon": "🌘",
-      "phase_name": "",
-      "tide_curve": [
-        0.39,
-        0.26,
-        0.17,
-        0.15,
-        0.22,
-        0.35,
-        0.51,
-        0.65,
-        0.72,
-        0.7,
-        0.56
-      ],
-      "ebb_m": 0.18,
-      "morning_ebb_m": -0.33,
-      "predawn_ebb_m": 0.35,
-      "stop_h": 9,
-      "rise_m": 0.33,
-      "flow_label": "上げ主体",
-      "flow_type": "flood",
-      "f_month": 0.474,
-      "f_moon": 0.595,
-      "f_ebb": 0.13,
-      "f_kuroshio": null,
-      "kuroshio_known": false,
-      "kuroshio_state": "unassessed",
-      "aim_score": 41.8
-    },
-    {
       "date": "2026-12-07",
       "weekday": 0,
       "moon_age": 27.8,
@@ -164,11 +128,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.474,
       "f_moon": 0.678,
-      "f_ebb": 0.13,
+      "f_ebb": 0.126,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 43.4
+      "aim_score": 43.3
     },
     {
       "date": "2026-12-08",
@@ -200,11 +164,11 @@
       "flow_type": "slack",
       "f_month": 0.474,
       "f_moon": 1.0,
-      "f_ebb": 0.123,
+      "f_ebb": 0.119,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 49.7,
+      "aim_score": 49.6,
       "is_top": true
     },
     {
@@ -237,11 +201,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.51,
-      "f_ebb": 0.188,
+      "f_ebb": 0.182,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 41.5
+      "aim_score": 41.3
     },
     {
       "date": "2026-12-10",
@@ -273,11 +237,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.59,
-      "f_ebb": 0.225,
+      "f_ebb": 0.217,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 44.0
+      "aim_score": 43.8
     },
     {
       "date": "2026-12-11",
@@ -309,11 +273,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.659,
-      "f_ebb": 0.268,
+      "f_ebb": 0.259,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 46.5
+      "aim_score": 46.2
     },
     {
       "date": "2026-12-12",
@@ -345,11 +309,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.828,
-      "f_ebb": 0.283,
+      "f_ebb": 0.273,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 50.2,
+      "aim_score": 50.0,
       "is_top": true
     },
     {
@@ -382,11 +346,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.517,
-      "f_ebb": 0.268,
+      "f_ebb": 0.259,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 43.6
+      "aim_score": 43.4
     },
     {
       "date": "2026-12-14",
@@ -418,11 +382,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.207,
-      "f_ebb": 0.203,
+      "f_ebb": 0.196,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 35.8
+      "aim_score": 35.6
     },
     {
       "date": "2026-12-15",
@@ -454,11 +418,11 @@
       "flow_type": "slack",
       "f_month": 0.474,
       "f_moon": 0.0,
-      "f_ebb": 0.109,
+      "f_ebb": 0.105,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 29.3
+      "aim_score": 29.2
     },
     {
       "date": "2026-12-16",
@@ -634,11 +598,11 @@
       "flow_type": "flood",
       "f_month": 0.474,
       "f_moon": 0.66,
-      "f_ebb": 0.043,
+      "f_ebb": 0.042,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 40.9
+      "aim_score": 40.8
     },
     {
       "date": "2026-12-21",
@@ -670,11 +634,11 @@
       "flow_type": "flood",
       "f_month": 0.474,
       "f_moon": 0.885,
-      "f_ebb": 0.109,
+      "f_ebb": 0.105,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 47.0
+      "aim_score": 46.9
     },
     {
       "date": "2026-12-22",
@@ -706,11 +670,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.474,
       "f_moon": 0.885,
-      "f_ebb": 0.145,
+      "f_ebb": 0.14,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 47.9
+      "aim_score": 47.8
     },
     {
       "date": "2026-12-23",
@@ -741,12 +705,12 @@
       "flow_label": "動き小",
       "flow_type": "slack",
       "f_month": 0.474,
-      "f_moon": 0.805,
-      "f_ebb": 0.159,
+      "f_moon": 0.724,
+      "f_ebb": 0.154,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 46.7
+      "aim_score": 44.9
     },
     {
       "date": "2026-12-24",
@@ -777,12 +741,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.474,
-      "f_moon": 0.805,
-      "f_ebb": 0.283,
+      "f_moon": 0.724,
+      "f_ebb": 0.273,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 49.7
+      "aim_score": 47.9
     },
     {
       "date": "2026-12-25",
@@ -813,12 +777,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.474,
-      "f_moon": 0.632,
-      "f_ebb": 0.341,
+      "f_moon": 0.552,
+      "f_ebb": 0.329,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 47.7
+      "aim_score": 45.8
     },
     {
       "date": "2026-12-26",
@@ -850,11 +814,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.839,
-      "f_ebb": 0.413,
+      "f_ebb": 0.399,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 53.7,
+      "aim_score": 53.3,
       "is_top": true
     },
     {
@@ -887,11 +851,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.448,
-      "f_ebb": 0.42,
+      "f_ebb": 0.406,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 46.1
+      "aim_score": 45.7
     },
     {
       "date": "2026-12-28",
@@ -923,11 +887,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.46,
-      "f_ebb": 0.362,
+      "f_ebb": 0.35,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 44.8
+      "aim_score": 44.5
     },
     {
       "date": "2026-12-29",
@@ -959,11 +923,11 @@
       "flow_type": "ebb",
       "f_month": 0.474,
       "f_moon": 0.639,
-      "f_ebb": 0.239,
+      "f_ebb": 0.231,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 45.3
+      "aim_score": 45.1
     },
     {
       "date": "2026-12-30",
@@ -995,11 +959,11 @@
       "flow_type": "slack",
       "f_month": 0.474,
       "f_moon": 0.515,
-      "f_ebb": 0.101,
+      "f_ebb": 0.098,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 39.4
+      "aim_score": 39.3
     },
     {
       "date": "2026-12-31",
@@ -1175,11 +1139,11 @@
       "flow_type": "slack",
       "f_month": 0.0,
       "f_moon": 0.595,
-      "f_ebb": 0.058,
+      "f_ebb": 0.056,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 23.4
+      "aim_score": 23.3
     },
     {
       "date": "2027-01-05",
@@ -1211,11 +1175,11 @@
       "flow_type": "slack",
       "f_month": 0.0,
       "f_moon": 0.678,
-      "f_ebb": 0.08,
+      "f_ebb": 0.077,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 25.6
+      "aim_score": 25.5
     },
     {
       "date": "2027-01-06",
@@ -1247,11 +1211,11 @@
       "flow_type": "slack",
       "f_month": 0.0,
       "f_moon": 1.0,
-      "f_ebb": 0.087,
+      "f_ebb": 0.084,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 32.2
+      "aim_score": 32.1
     },
     {
       "date": "2027-01-07",
@@ -1283,11 +1247,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.678,
-      "f_ebb": 0.181,
+      "f_ebb": 0.175,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 28.1
+      "aim_score": 27.9
     },
     {
       "date": "2027-01-08",
@@ -1319,11 +1283,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.51,
-      "f_ebb": 0.254,
+      "f_ebb": 0.245,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 26.5
+      "aim_score": 26.3
     },
     {
       "date": "2027-01-09",
@@ -1355,11 +1319,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.59,
-      "f_ebb": 0.319,
+      "f_ebb": 0.308,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 29.8
+      "aim_score": 29.5
     },
     {
       "date": "2027-01-10",
@@ -1391,11 +1355,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.659,
-      "f_ebb": 0.391,
+      "f_ebb": 0.378,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 33.0
+      "aim_score": 32.6
     },
     {
       "date": "2027-01-11",
@@ -1427,11 +1391,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.828,
-      "f_ebb": 0.428,
+      "f_ebb": 0.413,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 37.2,
+      "aim_score": 36.9,
       "is_top": true
     },
     {
@@ -1464,11 +1428,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.517,
-      "f_ebb": 0.42,
+      "f_ebb": 0.406,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 30.9
+      "aim_score": 30.5
     },
     {
       "date": "2027-01-13",
@@ -1500,11 +1464,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.207,
-      "f_ebb": 0.362,
+      "f_ebb": 0.35,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 23.2
+      "aim_score": 22.9
     },
     {
       "date": "2027-01-14",
@@ -1536,11 +1500,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.0,
-      "f_ebb": 0.261,
+      "f_ebb": 0.252,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 16.5
+      "aim_score": 16.3
     },
     {
       "date": "2027-01-15",
@@ -1572,11 +1536,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.276,
-      "f_ebb": 0.138,
+      "f_ebb": 0.133,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 19.0
+      "aim_score": 18.8
     },
     {
       "date": "2027-01-16",
@@ -1716,11 +1680,11 @@
       "flow_type": "flood",
       "f_month": 0.0,
       "f_moon": 0.66,
-      "f_ebb": 0.072,
+      "f_ebb": 0.07,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 25.0
+      "aim_score": 24.9
     },
     {
       "date": "2027-01-20",
@@ -1752,11 +1716,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.0,
       "f_moon": 0.885,
-      "f_ebb": 0.116,
+      "f_ebb": 0.112,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 30.6
+      "aim_score": 30.5
     },
     {
       "date": "2027-01-21",
@@ -1788,11 +1752,11 @@
       "flow_type": "slack",
       "f_month": 0.0,
       "f_moon": 0.885,
-      "f_ebb": 0.145,
+      "f_ebb": 0.14,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 31.3
+      "aim_score": 31.2
     },
     {
       "date": "2027-01-22",
@@ -1823,12 +1787,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.0,
-      "f_moon": 0.805,
-      "f_ebb": 0.29,
+      "f_moon": 0.724,
+      "f_ebb": 0.28,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 33.3
+      "aim_score": 31.5
     },
     {
       "date": "2027-01-23",
@@ -1859,12 +1823,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.0,
-      "f_moon": 0.805,
-      "f_ebb": 0.406,
+      "f_moon": 0.724,
+      "f_ebb": 0.392,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 36.2,
+      "aim_score": 34.3,
       "is_top": true
     },
     {
@@ -1896,12 +1860,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.0,
-      "f_moon": 0.632,
-      "f_ebb": 0.493,
+      "f_moon": 0.552,
+      "f_ebb": 0.476,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 35.0
+      "aim_score": 32.9
     },
     {
       "date": "2027-01-25",
@@ -1933,11 +1897,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.839,
-      "f_ebb": 0.565,
+      "f_ebb": 0.545,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 40.9,
+      "aim_score": 40.4,
       "is_top": true
     },
     {
@@ -1970,11 +1934,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.448,
-      "f_ebb": 0.565,
+      "f_ebb": 0.545,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 33.1
+      "aim_score": 32.6
     },
     {
       "date": "2027-01-27",
@@ -2006,11 +1970,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.46,
-      "f_ebb": 0.5,
+      "f_ebb": 0.483,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 31.7
+      "aim_score": 31.3
     },
     {
       "date": "2027-01-28",
@@ -2042,11 +2006,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.639,
-      "f_ebb": 0.391,
+      "f_ebb": 0.378,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 32.6
+      "aim_score": 32.2
     },
     {
       "date": "2027-01-29",
@@ -2078,11 +2042,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.515,
-      "f_ebb": 0.254,
+      "f_ebb": 0.245,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 26.6
+      "aim_score": 26.4
     },
     {
       "date": "2027-01-30",
@@ -2114,11 +2078,11 @@
       "flow_type": "ebb",
       "f_month": 0.0,
       "f_moon": 0.821,
-      "f_ebb": 0.116,
+      "f_ebb": 0.112,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 29.3
+      "aim_score": 29.2
     },
     {
       "date": "2027-01-31",
@@ -2154,7 +2118,7 @@
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 19.1
+      "aim_score": 19.0
     },
     {
       "date": "2027-02-01",
@@ -2222,7 +2186,7 @@
       "flow_type": "slack",
       "f_month": 1.0,
       "f_moon": 0.274,
-      "f_ebb": 0.029,
+      "f_ebb": 0.028,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -2258,7 +2222,7 @@
       "flow_type": "slack",
       "f_month": 1.0,
       "f_moon": 0.595,
-      "f_ebb": 0.065,
+      "f_ebb": 0.063,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -2294,11 +2258,11 @@
       "flow_type": "slack",
       "f_month": 1.0,
       "f_moon": 0.678,
-      "f_ebb": 0.123,
+      "f_ebb": 0.119,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 61.6
+      "aim_score": 61.5
     },
     {
       "date": "2027-02-05",
@@ -2330,11 +2294,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 1.0,
-      "f_ebb": 0.225,
+      "f_ebb": 0.217,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 70.6
+      "aim_score": 70.4
     },
     {
       "date": "2027-02-06",
@@ -2366,11 +2330,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.678,
-      "f_ebb": 0.326,
+      "f_ebb": 0.315,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 66.7
+      "aim_score": 66.4
     },
     {
       "date": "2027-02-07",
@@ -2402,11 +2366,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.51,
-      "f_ebb": 0.428,
+      "f_ebb": 0.413,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 65.9
+      "aim_score": 65.5
     },
     {
       "date": "2027-02-08",
@@ -2438,11 +2402,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.59,
-      "f_ebb": 0.5,
+      "f_ebb": 0.483,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 69.3
+      "aim_score": 68.9
     },
     {
       "date": "2027-02-09",
@@ -2474,11 +2438,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.659,
-      "f_ebb": 0.572,
+      "f_ebb": 0.552,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 72.5
+      "aim_score": 72.0
     },
     {
       "date": "2027-02-10",
@@ -2510,11 +2474,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.828,
-      "f_ebb": 0.616,
+      "f_ebb": 0.594,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 77.0,
+      "aim_score": 76.4,
       "is_top": true
     },
     {
@@ -2547,11 +2511,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.517,
-      "f_ebb": 0.609,
+      "f_ebb": 0.587,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 70.6
+      "aim_score": 70.0
     },
     {
       "date": "2027-02-12",
@@ -2583,11 +2547,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.207,
-      "f_ebb": 0.536,
+      "f_ebb": 0.517,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 62.5
+      "aim_score": 62.1
     },
     {
       "date": "2027-02-13",
@@ -2619,11 +2583,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.0,
-      "f_ebb": 0.413,
+      "f_ebb": 0.399,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 55.3
+      "aim_score": 55.0
     },
     {
       "date": "2027-02-14",
@@ -2655,11 +2619,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.276,
-      "f_ebb": 0.246,
+      "f_ebb": 0.238,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 56.7
+      "aim_score": 56.5
     },
     {
       "date": "2027-02-15",
@@ -2691,7 +2655,7 @@
       "flow_type": "slack",
       "f_month": 1.0,
       "f_moon": 0.517,
-      "f_ebb": 0.08,
+      "f_ebb": 0.077,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -2763,7 +2727,7 @@
       "flow_type": "slack",
       "f_month": 1.0,
       "f_moon": 0.579,
-      "f_ebb": 0.065,
+      "f_ebb": 0.063,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -2799,11 +2763,11 @@
       "flow_type": "ebbstop",
       "f_month": 1.0,
       "f_moon": 0.66,
-      "f_ebb": 0.123,
+      "f_ebb": 0.119,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 61.3
+      "aim_score": 61.2
     },
     {
       "date": "2027-02-19",
@@ -2835,11 +2799,11 @@
       "flow_type": "slack",
       "f_month": 1.0,
       "f_moon": 0.885,
-      "f_ebb": 0.159,
+      "f_ebb": 0.154,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 66.7
+      "aim_score": 66.5
     },
     {
       "date": "2027-02-20",
@@ -2871,11 +2835,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.885,
-      "f_ebb": 0.319,
+      "f_ebb": 0.308,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 70.7
+      "aim_score": 70.4
     },
     {
       "date": "2027-02-21",
@@ -2906,12 +2870,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 1.0,
-      "f_moon": 0.805,
-      "f_ebb": 0.486,
+      "f_moon": 0.724,
+      "f_ebb": 0.469,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 73.2
+      "aim_score": 71.2
     },
     {
       "date": "2027-02-22",
@@ -2942,12 +2906,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 1.0,
-      "f_moon": 0.805,
-      "f_ebb": 0.616,
+      "f_moon": 0.724,
+      "f_ebb": 0.594,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 76.5,
+      "aim_score": 74.3,
       "is_top": true
     },
     {
@@ -2979,12 +2943,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 1.0,
-      "f_moon": 0.632,
-      "f_ebb": 0.688,
+      "f_moon": 0.552,
+      "f_ebb": 0.664,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 74.9
+      "aim_score": 72.6
     },
     {
       "date": "2027-02-24",
@@ -3016,11 +2980,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.839,
-      "f_ebb": 0.717,
+      "f_ebb": 0.692,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 79.7,
+      "aim_score": 79.1,
       "is_top": true
     },
     {
@@ -3053,11 +3017,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.448,
-      "f_ebb": 0.696,
+      "f_ebb": 0.671,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 71.4
+      "aim_score": 70.7
     },
     {
       "date": "2027-02-26",
@@ -3089,11 +3053,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.46,
-      "f_ebb": 0.609,
+      "f_ebb": 0.587,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 69.4
+      "aim_score": 68.9
     },
     {
       "date": "2027-02-27",
@@ -3125,11 +3089,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.639,
-      "f_ebb": 0.478,
+      "f_ebb": 0.462,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 69.7
+      "aim_score": 69.3
     },
     {
       "date": "2027-02-28",
@@ -3161,11 +3125,11 @@
       "flow_type": "ebb",
       "f_month": 1.0,
       "f_moon": 0.515,
-      "f_ebb": 0.326,
+      "f_ebb": 0.315,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 63.5
+      "aim_score": 63.2
     },
     {
       "date": "2027-03-01",
@@ -3197,11 +3161,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.821,
-      "f_ebb": 0.188,
+      "f_ebb": 0.182,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 39.5
+      "aim_score": 39.3
     },
     {
       "date": "2027-03-02",
@@ -3233,11 +3197,11 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.434,
-      "f_ebb": 0.08,
+      "f_ebb": 0.077,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 29.0
+      "aim_score": 28.9
     },
     {
       "date": "2027-03-03",
@@ -3269,7 +3233,7 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.821,
-      "f_ebb": 0.051,
+      "f_ebb": 0.049,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -3305,11 +3269,11 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.274,
-      "f_ebb": 0.094,
+      "f_ebb": 0.091,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 26.2
+      "aim_score": 26.1
     },
     {
       "date": "2027-03-05",
@@ -3341,11 +3305,11 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.595,
-      "f_ebb": 0.138,
+      "f_ebb": 0.133,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 33.7
+      "aim_score": 33.6
     },
     {
       "date": "2027-03-06",
@@ -3377,11 +3341,11 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.678,
-      "f_ebb": 0.232,
+      "f_ebb": 0.224,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 37.7
+      "aim_score": 37.5
     },
     {
       "date": "2027-03-07",
@@ -3413,11 +3377,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 1.0,
-      "f_ebb": 0.348,
+      "f_ebb": 0.336,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 47.0
+      "aim_score": 46.7
     },
     {
       "date": "2027-03-08",
@@ -3449,11 +3413,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.678,
-      "f_ebb": 0.486,
+      "f_ebb": 0.469,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 44.0
+      "aim_score": 43.6
     },
     {
       "date": "2027-03-09",
@@ -3485,11 +3449,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.51,
-      "f_ebb": 0.616,
+      "f_ebb": 0.594,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 43.9
+      "aim_score": 43.4
     },
     {
       "date": "2027-03-10",
@@ -3521,11 +3485,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.59,
-      "f_ebb": 0.717,
+      "f_ebb": 0.692,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 48.1
+      "aim_score": 47.4
     },
     {
       "date": "2027-03-11",
@@ -3557,11 +3521,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.659,
-      "f_ebb": 0.775,
+      "f_ebb": 0.748,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 50.9
+      "aim_score": 50.2
     },
     {
       "date": "2027-03-12",
@@ -3593,11 +3557,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.828,
-      "f_ebb": 0.768,
+      "f_ebb": 0.741,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 54.1,
+      "aim_score": 53.4,
       "is_top": true
     },
     {
@@ -3630,11 +3594,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.517,
-      "f_ebb": 0.725,
+      "f_ebb": 0.699,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 46.8
+      "aim_score": 46.2
     },
     {
       "date": "2027-03-14",
@@ -3666,11 +3630,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.207,
-      "f_ebb": 0.601,
+      "f_ebb": 0.58,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 37.5
+      "aim_score": 37.0
     },
     {
       "date": "2027-03-15",
@@ -3702,11 +3666,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.0,
-      "f_ebb": 0.413,
+      "f_ebb": 0.399,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 28.7
+      "aim_score": 28.3
     },
     {
       "date": "2027-03-16",
@@ -3738,11 +3702,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.276,
-      "f_ebb": 0.188,
+      "f_ebb": 0.182,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 28.6
+      "aim_score": 28.4
     },
     {
       "date": "2027-03-17",
@@ -3810,7 +3774,7 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.545,
-      "f_ebb": 0.08,
+      "f_ebb": 0.077,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -3846,11 +3810,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.238,
       "f_moon": 0.579,
-      "f_ebb": 0.152,
+      "f_ebb": 0.147,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 33.7
+      "aim_score": 33.6
     },
     {
       "date": "2027-03-20",
@@ -3882,11 +3846,11 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.66,
-      "f_ebb": 0.21,
+      "f_ebb": 0.203,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 36.8
+      "aim_score": 36.6
     },
     {
       "date": "2027-03-21",
@@ -3918,11 +3882,11 @@
       "flow_type": "slack",
       "f_month": 0.238,
       "f_moon": 0.885,
-      "f_ebb": 0.29,
+      "f_ebb": 0.28,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 43.3
+      "aim_score": 43.0
     },
     {
       "date": "2027-03-22",
@@ -3954,11 +3918,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.885,
-      "f_ebb": 0.5,
+      "f_ebb": 0.483,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 48.5
+      "aim_score": 48.1
     },
     {
       "date": "2027-03-23",
@@ -3989,12 +3953,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.238,
-      "f_moon": 0.805,
-      "f_ebb": 0.688,
+      "f_moon": 0.724,
+      "f_ebb": 0.664,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 51.6
+      "aim_score": 49.4
     },
     {
       "date": "2027-03-24",
@@ -4025,12 +3989,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.238,
-      "f_moon": 0.805,
-      "f_ebb": 0.812,
+      "f_moon": 0.724,
+      "f_ebb": 0.783,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 54.7,
+      "aim_score": 52.4,
       "is_top": true
     },
     {
@@ -4062,12 +4026,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.238,
-      "f_moon": 0.632,
-      "f_ebb": 0.855,
+      "f_moon": 0.552,
+      "f_ebb": 0.825,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 52.4
+      "aim_score": 50.0
     },
     {
       "date": "2027-03-26",
@@ -4099,11 +4063,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.839,
-      "f_ebb": 0.812,
+      "f_ebb": 0.783,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 55.4,
+      "aim_score": 54.7,
       "is_top": true
     },
     {
@@ -4136,11 +4100,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.448,
-      "f_ebb": 0.71,
+      "f_ebb": 0.685,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 45.1
+      "aim_score": 44.4
     },
     {
       "date": "2027-03-28",
@@ -4172,11 +4136,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.46,
-      "f_ebb": 0.587,
+      "f_ebb": 0.566,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 42.2
+      "aim_score": 41.7
     },
     {
       "date": "2027-03-29",
@@ -4208,11 +4172,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.639,
-      "f_ebb": 0.435,
+      "f_ebb": 0.42,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 42.0
+      "aim_score": 41.6
     },
     {
       "date": "2027-03-30",
@@ -4244,11 +4208,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.515,
-      "f_ebb": 0.275,
+      "f_ebb": 0.266,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 35.5
+      "aim_score": 35.3
     },
     {
       "date": "2027-03-31",
@@ -4280,11 +4244,11 @@
       "flow_type": "ebb",
       "f_month": 0.238,
       "f_moon": 0.821,
-      "f_ebb": 0.152,
+      "f_ebb": 0.147,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 38.6
+      "aim_score": 38.4
     },
     {
       "date": "2027-04-01",
@@ -4316,7 +4280,7 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.434,
-      "f_ebb": 0.072,
+      "f_ebb": 0.07,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -4352,11 +4316,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.821,
-      "f_ebb": 0.116,
+      "f_ebb": 0.112,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 59.4
+      "aim_score": 59.3
     },
     {
       "date": "2027-04-03",
@@ -4388,11 +4352,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.86,
       "f_moon": 0.274,
-      "f_ebb": 0.167,
+      "f_ebb": 0.161,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 49.8
+      "aim_score": 49.6
     },
     {
       "date": "2027-04-04",
@@ -4424,11 +4388,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.595,
-      "f_ebb": 0.21,
+      "f_ebb": 0.203,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 57.3
+      "aim_score": 57.1
     },
     {
       "date": "2027-04-05",
@@ -4460,11 +4424,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.678,
-      "f_ebb": 0.268,
+      "f_ebb": 0.259,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 60.4
+      "aim_score": 60.1
     },
     {
       "date": "2027-04-06",
@@ -4496,11 +4460,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 1.0,
-      "f_ebb": 0.435,
+      "f_ebb": 0.42,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 71.0
+      "aim_score": 70.6
     },
     {
       "date": "2027-04-07",
@@ -4532,11 +4496,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.51,
-      "f_ebb": 0.623,
+      "f_ebb": 0.601,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 65.9
+      "aim_score": 65.3
     },
     {
       "date": "2027-04-08",
@@ -4568,11 +4532,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.59,
-      "f_ebb": 0.79,
+      "f_ebb": 0.762,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 71.7
+      "aim_score": 71.0
     },
     {
       "date": "2027-04-09",
@@ -4604,11 +4568,12 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.659,
-      "f_ebb": 0.906,
+      "f_ebb": 0.874,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 75.9
+      "aim_score": 75.1,
+      "is_top": true
     },
     {
       "date": "2027-04-10",
@@ -4640,11 +4605,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.828,
-      "f_ebb": 0.928,
+      "f_ebb": 0.895,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 79.9,
+      "aim_score": 79.0,
       "is_top": true
     },
     {
@@ -4677,11 +4642,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.517,
-      "f_ebb": 0.848,
+      "f_ebb": 0.818,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 71.7
+      "aim_score": 70.9
     },
     {
       "date": "2027-04-12",
@@ -4713,11 +4678,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.207,
-      "f_ebb": 0.688,
+      "f_ebb": 0.664,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 61.5
+      "aim_score": 60.9
     },
     {
       "date": "2027-04-13",
@@ -4749,11 +4714,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.0,
-      "f_ebb": 0.478,
+      "f_ebb": 0.462,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 52.1
+      "aim_score": 51.7
     },
     {
       "date": "2027-04-14",
@@ -4785,11 +4750,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.276,
-      "f_ebb": 0.21,
+      "f_ebb": 0.203,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 50.9
+      "aim_score": 50.7
     },
     {
       "date": "2027-04-15",
@@ -4857,11 +4822,11 @@
       "flow_type": "flood",
       "f_month": 0.86,
       "f_moon": 0.545,
-      "f_ebb": 0.08,
+      "f_ebb": 0.077,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 53.0
+      "aim_score": 52.9
     },
     {
       "date": "2027-04-17",
@@ -4893,11 +4858,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.86,
       "f_moon": 0.579,
-      "f_ebb": 0.167,
+      "f_ebb": 0.161,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 55.9
+      "aim_score": 55.7
     },
     {
       "date": "2027-04-18",
@@ -4929,11 +4894,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.86,
       "f_moon": 0.66,
-      "f_ebb": 0.239,
+      "f_ebb": 0.231,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 59.3
+      "aim_score": 59.1
     },
     {
       "date": "2027-04-19",
@@ -4965,11 +4930,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.885,
-      "f_ebb": 0.29,
+      "f_ebb": 0.28,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 65.1
+      "aim_score": 64.8
     },
     {
       "date": "2027-04-20",
@@ -5001,11 +4966,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.885,
-      "f_ebb": 0.428,
+      "f_ebb": 0.413,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 68.5
+      "aim_score": 68.1
     },
     {
       "date": "2027-04-21",
@@ -5036,12 +5001,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.86,
-      "f_moon": 0.805,
-      "f_ebb": 0.652,
+      "f_moon": 0.724,
+      "f_ebb": 0.629,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 72.5
+      "aim_score": 70.3
     },
     {
       "date": "2027-04-22",
@@ -5072,13 +5037,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.86,
-      "f_moon": 0.805,
-      "f_ebb": 0.812,
+      "f_moon": 0.724,
+      "f_ebb": 0.783,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 76.5,
-      "is_top": true
+      "aim_score": 74.2
     },
     {
       "date": "2027-04-23",
@@ -5109,12 +5073,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.86,
-      "f_moon": 0.632,
-      "f_ebb": 0.891,
+      "f_moon": 0.552,
+      "f_ebb": 0.86,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 75.0
+      "aim_score": 72.7
     },
     {
       "date": "2027-04-24",
@@ -5146,11 +5110,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.839,
-      "f_ebb": 0.877,
+      "f_ebb": 0.846,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 78.8,
+      "aim_score": 78.1,
       "is_top": true
     },
     {
@@ -5183,11 +5147,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.448,
-      "f_ebb": 0.79,
+      "f_ebb": 0.762,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 68.8
+      "aim_score": 68.1
     },
     {
       "date": "2027-04-26",
@@ -5219,11 +5183,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.46,
-      "f_ebb": 0.652,
+      "f_ebb": 0.629,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 65.6
+      "aim_score": 65.0
     },
     {
       "date": "2027-04-27",
@@ -5255,11 +5219,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.639,
-      "f_ebb": 0.486,
+      "f_ebb": 0.469,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 65.0
+      "aim_score": 64.6
     },
     {
       "date": "2027-04-28",
@@ -5291,11 +5255,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.515,
-      "f_ebb": 0.312,
+      "f_ebb": 0.301,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 58.2
+      "aim_score": 57.9
     },
     {
       "date": "2027-04-29",
@@ -5327,11 +5291,11 @@
       "flow_type": "ebb",
       "f_month": 0.86,
       "f_moon": 0.821,
-      "f_ebb": 0.152,
+      "f_ebb": 0.147,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 60.3
+      "aim_score": 60.2
     },
     {
       "date": "2027-04-30",
@@ -5363,11 +5327,11 @@
       "flow_type": "slack",
       "f_month": 0.86,
       "f_moon": 0.434,
-      "f_ebb": 0.051,
+      "f_ebb": 0.049,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 50.1
+      "aim_score": 50.0
     },
     {
       "date": "2027-05-01",
@@ -5399,11 +5363,11 @@
       "flow_type": "slack",
       "f_month": 0.073,
       "f_moon": 0.821,
-      "f_ebb": 0.094,
+      "f_ebb": 0.091,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 31.3
+      "aim_score": 31.2
     },
     {
       "date": "2027-05-02",
@@ -5435,11 +5399,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.073,
       "f_moon": 0.274,
-      "f_ebb": 0.152,
+      "f_ebb": 0.147,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 21.8
+      "aim_score": 21.7
     },
     {
       "date": "2027-05-03",
@@ -5471,11 +5435,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.073,
       "f_moon": 0.595,
-      "f_ebb": 0.217,
+      "f_ebb": 0.21,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 29.9
+      "aim_score": 29.7
     },
     {
       "date": "2027-05-04",
@@ -5507,11 +5471,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.073,
       "f_moon": 0.678,
-      "f_ebb": 0.275,
+      "f_ebb": 0.266,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 33.0
+      "aim_score": 32.7
     },
     {
       "date": "2027-05-05",
@@ -5543,11 +5507,11 @@
       "flow_type": "slack",
       "f_month": 0.073,
       "f_moon": 1.0,
-      "f_ebb": 0.312,
+      "f_ebb": 0.301,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 40.3
+      "aim_score": 40.1
     },
     {
       "date": "2027-05-06",
@@ -5579,11 +5543,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.678,
-      "f_ebb": 0.543,
+      "f_ebb": 0.524,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 39.7
+      "aim_score": 39.2
     },
     {
       "date": "2027-05-07",
@@ -5615,11 +5579,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.51,
-      "f_ebb": 0.775,
+      "f_ebb": 0.748,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 42.1
+      "aim_score": 41.4
     },
     {
       "date": "2027-05-08",
@@ -5651,11 +5615,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.59,
-      "f_ebb": 0.942,
+      "f_ebb": 0.909,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 47.9
+      "aim_score": 47.1
     },
     {
       "date": "2027-05-09",
@@ -5687,11 +5651,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.659,
-      "f_ebb": 1.0,
+      "f_ebb": 0.965,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 50.7,
+      "aim_score": 49.8,
       "is_top": true
     },
     {
@@ -5724,11 +5688,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.828,
-      "f_ebb": 0.928,
+      "f_ebb": 0.895,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 52.3,
+      "aim_score": 51.5,
       "is_top": true
     },
     {
@@ -5761,11 +5725,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.517,
-      "f_ebb": 0.732,
+      "f_ebb": 0.706,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 41.2
+      "aim_score": 40.5
     },
     {
       "date": "2027-05-12",
@@ -5797,11 +5761,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.207,
-      "f_ebb": 0.493,
+      "f_ebb": 0.476,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 29.0
+      "aim_score": 28.6
     },
     {
       "date": "2027-05-13",
@@ -5833,11 +5797,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.0,
-      "f_ebb": 0.203,
+      "f_ebb": 0.196,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 17.6
+      "aim_score": 17.4
     },
     {
       "date": "2027-05-14",
@@ -5905,11 +5869,11 @@
       "flow_type": "flood",
       "f_month": 0.073,
       "f_moon": 0.517,
-      "f_ebb": 0.051,
+      "f_ebb": 0.049,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 24.2
+      "aim_score": 24.1
     },
     {
       "date": "2027-05-16",
@@ -5941,11 +5905,11 @@
       "flow_type": "flood",
       "f_month": 0.073,
       "f_moon": 0.545,
-      "f_ebb": 0.138,
+      "f_ebb": 0.133,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 26.9
+      "aim_score": 26.8
     },
     {
       "date": "2027-05-17",
@@ -5977,11 +5941,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.073,
       "f_moon": 0.579,
-      "f_ebb": 0.225,
+      "f_ebb": 0.217,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 29.7
+      "aim_score": 29.5
     },
     {
       "date": "2027-05-18",
@@ -6013,11 +5977,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.073,
       "f_moon": 0.66,
-      "f_ebb": 0.29,
+      "f_ebb": 0.28,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 33.0
+      "aim_score": 32.7
     },
     {
       "date": "2027-05-19",
@@ -6049,11 +6013,11 @@
       "flow_type": "slack",
       "f_month": 0.073,
       "f_moon": 0.885,
-      "f_ebb": 0.333,
+      "f_ebb": 0.322,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 38.6
+      "aim_score": 38.3
     },
     {
       "date": "2027-05-20",
@@ -6085,11 +6049,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.885,
-      "f_ebb": 0.551,
+      "f_ebb": 0.531,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 44.0
+      "aim_score": 43.5
     },
     {
       "date": "2027-05-21",
@@ -6120,12 +6084,12 @@
       "flow_label": "下げ 〜11時",
       "flow_type": "ebb",
       "f_month": 0.073,
-      "f_moon": 0.805,
-      "f_ebb": 0.739,
+      "f_moon": 0.724,
+      "f_ebb": 0.713,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 47.1
+      "aim_score": 44.9
     },
     {
       "date": "2027-05-22",
@@ -6156,13 +6120,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.073,
-      "f_moon": 0.805,
-      "f_ebb": 0.841,
+      "f_moon": 0.724,
+      "f_ebb": 0.811,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 49.6,
-      "is_top": true
+      "aim_score": 47.3
     },
     {
       "date": "2027-05-23",
@@ -6193,12 +6156,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.073,
-      "f_moon": 0.632,
-      "f_ebb": 0.862,
+      "f_moon": 0.552,
+      "f_ebb": 0.832,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 46.7
+      "aim_score": 44.4
     },
     {
       "date": "2027-05-24",
@@ -6230,11 +6193,12 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.839,
-      "f_ebb": 0.804,
+      "f_ebb": 0.776,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 49.4
+      "aim_score": 48.7,
+      "is_top": true
     },
     {
       "date": "2027-05-25",
@@ -6266,11 +6230,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.448,
-      "f_ebb": 0.681,
+      "f_ebb": 0.657,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 38.5
+      "aim_score": 37.9
     },
     {
       "date": "2027-05-26",
@@ -6302,11 +6266,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.46,
-      "f_ebb": 0.522,
+      "f_ebb": 0.503,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 34.8
+      "aim_score": 34.3
     },
     {
       "date": "2027-05-27",
@@ -6338,11 +6302,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.639,
-      "f_ebb": 0.355,
+      "f_ebb": 0.343,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 34.2
+      "aim_score": 33.9
     },
     {
       "date": "2027-05-28",
@@ -6374,11 +6338,11 @@
       "flow_type": "ebb",
       "f_month": 0.073,
       "f_moon": 0.515,
-      "f_ebb": 0.167,
+      "f_ebb": 0.161,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 27.0
+      "aim_score": 26.9
     },
     {
       "date": "2027-05-29",
@@ -6446,7 +6410,7 @@
       "flow_type": "flood",
       "f_month": 0.073,
       "f_moon": 0.434,
-      "f_ebb": 0.036,
+      "f_ebb": 0.035,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
@@ -6482,11 +6446,11 @@
       "flow_type": "flood",
       "f_month": 0.073,
       "f_moon": 0.821,
-      "f_ebb": 0.101,
+      "f_ebb": 0.098,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 31.5
+      "aim_score": 31.4
     },
     {
       "date": "2027-06-01",
@@ -6518,11 +6482,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.821,
       "f_moon": 0.274,
-      "f_ebb": 0.181,
+      "f_ebb": 0.175,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 48.7
+      "aim_score": 48.6
     },
     {
       "date": "2027-06-02",
@@ -6554,11 +6518,11 @@
       "flow_type": "ebbstop",
       "f_month": 0.821,
       "f_moon": 0.595,
-      "f_ebb": 0.254,
+      "f_ebb": 0.245,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 57.0
+      "aim_score": 56.8
     },
     {
       "date": "2027-06-03",
@@ -6590,11 +6554,11 @@
       "flow_type": "slack",
       "f_month": 0.821,
       "f_moon": 0.678,
-      "f_ebb": 0.319,
+      "f_ebb": 0.308,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 60.3
+      "aim_score": 60.0
     },
     {
       "date": "2027-06-04",
@@ -6626,11 +6590,11 @@
       "flow_type": "slack",
       "f_month": 0.821,
       "f_moon": 1.0,
-      "f_ebb": 0.457,
+      "f_ebb": 0.441,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 70.2,
+      "aim_score": 69.8,
       "is_top": true
     },
     {
@@ -6663,12 +6627,11 @@
       "flow_type": "ebb",
       "f_month": 0.821,
       "f_moon": 0.51,
-      "f_ebb": 0.739,
+      "f_ebb": 0.713,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 67.4,
-      "is_top": true
+      "aim_score": 66.8
     },
     {
       "date": "2027-06-06",
@@ -6700,11 +6663,48 @@
       "flow_type": "ebb",
       "f_month": 0.821,
       "f_moon": 0.59,
-      "f_ebb": 0.949,
+      "f_ebb": 0.916,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 74.3,
+      "aim_score": 73.4,
+      "is_top": true
+    },
+    {
+      "date": "2027-06-07",
+      "weekday": 0,
+      "moon_age": 2.3,
+      "lunar_day": 3,
+      "tide_name": "大潮",
+      "phase_icon": "🌒",
+      "phase_name": "",
+      "tide_curve": [
+        0.81,
+        0.62,
+        0.31,
+        -0.05,
+        -0.42,
+        -0.7,
+        -0.84,
+        -0.81,
+        -0.63,
+        -0.32,
+        0.04
+      ],
+      "ebb_m": 1.43,
+      "morning_ebb_m": 1.15,
+      "predawn_ebb_m": 0.55,
+      "stop_h": 12,
+      "rise_m": 0.0,
+      "flow_label": "下げ 〜12時",
+      "flow_type": "ebb",
+      "f_month": 0.821,
+      "f_moon": 0.659,
+      "f_ebb": 1.0,
+      "f_kuroshio": null,
+      "kuroshio_known": false,
+      "kuroshio_state": "outside_period",
+      "aim_score": 76.9,
       "is_top": true
     }
   ]
