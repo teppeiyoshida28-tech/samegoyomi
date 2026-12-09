@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T16:13:56.126941+09:00",
+  "generated_at": "2026-12-09T14:58:35.113659+09:00",
   "coverage": {
-    "start": "2026-12-08",
-    "end": "2027-06-08",
+    "start": "2026-12-09",
+    "end": "2027-06-09",
     "days": 183,
     "complete": true
   },
@@ -11,8 +11,8 @@
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
   "kuroshio": {
     "schema_version": 2,
-    "retrieved_at": "2026-12-08T16:13:56+09:00",
-    "updated": "2026-12-08",
+    "retrieved_at": "2026-12-09T14:58:34+09:00",
+    "updated": "2026-12-09",
     "issued_on": "2026-12-03",
     "valid_from": "2026-12-03",
     "valid_until": "2027-01-30",
@@ -98,43 +98,6 @@
   },
   "tide_note": "潮位は主要8分潮の調和近似による天文潮の参考値。風・気圧等の気象効果は含めず、将来期間の独立した精度検証は未実施。下げ因子=「朝(8時)に下げ進行中×昼まで継続」。未明からの下げは加点、8-9時下げ止まりは低評価。流れのタイムラグを考慮し昼過ぎ以降の下げは要求しない。",
   "days": [
-    {
-      "date": "2026-12-08",
-      "weekday": 1,
-      "moon_age": 28.8,
-      "lunar_day": 29,
-      "tide_name": "大潮",
-      "phase_icon": "🌑",
-      "phase_name": "新月",
-      "tide_curve": [
-        0.66,
-        0.54,
-        0.4,
-        0.28,
-        0.24,
-        0.27,
-        0.39,
-        0.54,
-        0.69,
-        0.77,
-        0.75
-      ],
-      "ebb_m": 0.17,
-      "morning_ebb_m": 0.01,
-      "predawn_ebb_m": 0.31,
-      "stop_h": 10,
-      "rise_m": 0.0,
-      "flow_label": "動き小",
-      "flow_type": "slack",
-      "f_month": 0.474,
-      "f_moon": 1.0,
-      "f_ebb": 0.119,
-      "f_kuroshio": null,
-      "kuroshio_known": false,
-      "kuroshio_state": "unassessed",
-      "aim_score": 49.6,
-      "is_top": true
-    },
     {
       "date": "2026-12-09",
       "weekday": 2,
@@ -710,7 +673,8 @@
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 47.9
+      "aim_score": 47.9,
+      "is_top": true
     },
     {
       "date": "2026-12-25",
@@ -6706,6 +6670,42 @@
       "kuroshio_state": "outside_period",
       "aim_score": 78.6,
       "is_top": true
+    },
+    {
+      "date": "2027-06-09",
+      "weekday": 2,
+      "moon_age": 4.3,
+      "lunar_day": 5,
+      "tide_name": "中潮",
+      "phase_icon": "🌒",
+      "phase_name": "",
+      "tide_curve": [
+        0.74,
+        0.75,
+        0.66,
+        0.46,
+        0.18,
+        -0.12,
+        -0.39,
+        -0.57,
+        -0.63,
+        -0.55,
+        -0.36
+      ],
+      "ebb_m": 1.05,
+      "morning_ebb_m": 1.05,
+      "predawn_ebb_m": -0.03,
+      "stop_h": 14,
+      "rise_m": 0.0,
+      "flow_label": "下げ 〜14時",
+      "flow_type": "ebb",
+      "f_month": 0.821,
+      "f_moon": 0.517,
+      "f_ebb": 0.734,
+      "f_kuroshio": null,
+      "kuroshio_known": false,
+      "kuroshio_state": "outside_period",
+      "aim_score": 67.4
     }
   ]
 }
