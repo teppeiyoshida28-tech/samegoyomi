@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T20:22:40.650757+09:00",
+  "generated_at": "2026-12-13T18:16:10.632972+09:00",
   "coverage": {
-    "start": "2026-12-12",
-    "end": "2027-06-12",
+    "start": "2026-12-13",
+    "end": "2027-06-13",
     "days": 183,
     "complete": true
   },
@@ -11,8 +11,8 @@
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
   "kuroshio": {
     "schema_version": 2,
-    "retrieved_at": "2026-12-12T20:22:40+09:00",
-    "updated": "2026-12-12",
+    "retrieved_at": "2026-12-13T18:16:10+09:00",
+    "updated": "2026-12-13",
     "issued_on": "2026-12-09",
     "valid_from": "2026-12-09",
     "valid_until": "2027-02-05",
@@ -48,9 +48,9 @@
   "moon_smooth": {
     "0": 3.19,
     "1": 3.24,
-    "2": 3.29,
-    "3": 3.4,
-    "4": 3.19,
+    "2": 3.32,
+    "3": 3.44,
+    "4": 3.23,
     "5": 2.98,
     "6": 2.83,
     "7": 3.02,
@@ -99,43 +99,6 @@
   "tide_note": "潮位は主要8分潮の調和近似による天文潮の参考値。風・気圧等の気象効果は含めず、将来期間の独立した精度検証は未実施。下げ因子=「朝(8時)に下げ進行中×昼まで継続」。未明からの下げは加点、8-9時下げ止まりは低評価。流れのタイムラグを考慮し昼過ぎ以降の下げは要求しない。",
   "days": [
     {
-      "date": "2026-12-12",
-      "weekday": 5,
-      "moon_age": 3.1,
-      "lunar_day": 4,
-      "tide_name": "中潮",
-      "phase_icon": "🌒",
-      "phase_name": "",
-      "tide_curve": [
-        0.61,
-        0.7,
-        0.69,
-        0.61,
-        0.48,
-        0.37,
-        0.3,
-        0.31,
-        0.38,
-        0.5,
-        0.62
-      ],
-      "ebb_m": 0.39,
-      "morning_ebb_m": 0.39,
-      "predawn_ebb_m": -0.28,
-      "stop_h": 12,
-      "rise_m": 0.0,
-      "flow_label": "下げ 〜12時",
-      "flow_type": "ebb",
-      "f_month": 0.505,
-      "f_moon": 0.828,
-      "f_ebb": 0.273,
-      "f_kuroshio": null,
-      "kuroshio_known": false,
-      "kuroshio_state": "unassessed",
-      "aim_score": 51.1,
-      "is_top": true
-    },
-    {
       "date": "2026-12-13",
       "weekday": 6,
       "moon_age": 4.1,
@@ -164,12 +127,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.505,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.259,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 44.5
+      "aim_score": 45.5
     },
     {
       "date": "2026-12-14",
@@ -493,7 +456,8 @@
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 48.9
+      "aim_score": 48.9,
+      "is_top": true
     },
     {
       "date": "2026-12-23",
@@ -1174,12 +1138,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.0,
-      "f_moon": 0.659,
+      "f_moon": 0.711,
       "f_ebb": 0.378,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 32.6
+      "aim_score": 33.7
     },
     {
       "date": "2027-01-11",
@@ -1210,12 +1174,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.0,
-      "f_moon": 0.828,
+      "f_moon": 0.879,
       "f_ebb": 0.413,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 36.9,
+      "aim_score": 37.9,
       "is_top": true
     },
     {
@@ -1247,12 +1211,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.0,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.406,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "unassessed",
-      "aim_score": 30.5
+      "aim_score": 31.5
     },
     {
       "date": "2027-01-13",
@@ -2257,12 +2221,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 1.0,
-      "f_moon": 0.659,
+      "f_moon": 0.711,
       "f_ebb": 0.552,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 72.0
+      "aim_score": 73.0
     },
     {
       "date": "2027-02-10",
@@ -2293,12 +2257,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 1.0,
-      "f_moon": 0.828,
+      "f_moon": 0.879,
       "f_ebb": 0.594,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 76.4,
+      "aim_score": 77.4,
       "is_top": true
     },
     {
@@ -2330,12 +2294,12 @@
       "flow_label": "下げ 〜14時",
       "flow_type": "ebb",
       "f_month": 1.0,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.587,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 70.0
+      "aim_score": 71.1
     },
     {
       "date": "2027-02-12",
@@ -3340,12 +3304,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.238,
-      "f_moon": 0.659,
+      "f_moon": 0.711,
       "f_ebb": 0.748,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 50.2
+      "aim_score": 51.3
     },
     {
       "date": "2027-03-12",
@@ -3376,12 +3340,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.238,
-      "f_moon": 0.828,
+      "f_moon": 0.879,
       "f_ebb": 0.741,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 53.4,
+      "aim_score": 54.5,
       "is_top": true
     },
     {
@@ -3413,12 +3377,12 @@
       "flow_label": "下げ 〜14時",
       "flow_type": "ebb",
       "f_month": 0.238,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.699,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 46.2
+      "aim_score": 47.2
     },
     {
       "date": "2027-03-14",
@@ -4387,12 +4351,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.86,
-      "f_moon": 0.659,
+      "f_moon": 0.711,
       "f_ebb": 0.874,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 75.1,
+      "aim_score": 76.2,
       "is_top": true
     },
     {
@@ -4424,12 +4388,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.86,
-      "f_moon": 0.828,
+      "f_moon": 0.879,
       "f_ebb": 0.895,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 79.0,
+      "aim_score": 80.1,
       "is_top": true
     },
     {
@@ -4461,12 +4425,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.86,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.818,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 70.9
+      "aim_score": 71.9
     },
     {
       "date": "2027-04-12",
@@ -5470,12 +5434,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.073,
-      "f_moon": 0.659,
+      "f_moon": 0.711,
       "f_ebb": 0.965,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 49.8,
+      "aim_score": 50.9,
       "is_top": true
     },
     {
@@ -5507,12 +5471,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.073,
-      "f_moon": 0.828,
+      "f_moon": 0.879,
       "f_ebb": 0.895,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 51.5,
+      "aim_score": 52.5,
       "is_top": true
     },
     {
@@ -5544,12 +5508,12 @@
       "flow_label": "下げ 〜14時",
       "flow_type": "ebb",
       "f_month": 0.073,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.706,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 40.5
+      "aim_score": 41.6
     },
     {
       "date": "2027-05-12",
@@ -6518,12 +6482,12 @@
       "flow_label": "下げ 〜12時",
       "flow_type": "ebb",
       "f_month": 0.821,
-      "f_moon": 0.659,
+      "f_moon": 0.711,
       "f_ebb": 1.0,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 76.9,
+      "aim_score": 78.0,
       "is_top": true
     },
     {
@@ -6555,12 +6519,12 @@
       "flow_label": "下げ 〜13時",
       "flow_type": "ebb",
       "f_month": 0.821,
-      "f_moon": 0.828,
+      "f_moon": 0.879,
       "f_ebb": 0.93,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 78.6,
+      "aim_score": 79.6,
       "is_top": true
     },
     {
@@ -6592,12 +6556,12 @@
       "flow_label": "下げ 〜14時",
       "flow_type": "ebb",
       "f_month": 0.821,
-      "f_moon": 0.517,
+      "f_moon": 0.569,
       "f_ebb": 0.734,
       "f_kuroshio": null,
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
-      "aim_score": 67.4
+      "aim_score": 68.5
     },
     {
       "date": "2027-06-10",
@@ -6706,6 +6670,42 @@
       "kuroshio_known": false,
       "kuroshio_state": "outside_period",
       "aim_score": 44.3
+    },
+    {
+      "date": "2027-06-13",
+      "weekday": 6,
+      "moon_age": 8.3,
+      "lunar_day": 9,
+      "tide_name": "小潮",
+      "phase_icon": "🌓",
+      "phase_name": "上弦",
+      "tide_curve": [
+        -0.08,
+        -0.07,
+        0.02,
+        0.14,
+        0.28,
+        0.39,
+        0.46,
+        0.45,
+        0.39,
+        0.28,
+        0.16
+      ],
+      "ebb_m": 0.0,
+      "morning_ebb_m": -0.44,
+      "predawn_ebb_m": -0.04,
+      "stop_h": 6,
+      "rise_m": 0.44,
+      "flow_label": "上げ主体",
+      "flow_type": "flood",
+      "f_month": 0.821,
+      "f_moon": 0.517,
+      "f_ebb": 0.0,
+      "f_kuroshio": null,
+      "kuroshio_known": false,
+      "kuroshio_state": "outside_period",
+      "aim_score": 49.1
     }
   ]
 }
