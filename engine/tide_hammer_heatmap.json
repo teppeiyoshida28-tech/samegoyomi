@@ -1,53 +1,9 @@
 {
-  "generated_at": "2026-12-12T20:18:15.715916+09:00",
+  "generated_at": "2026-12-20T08:57:13.956695+09:00",
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
-  "n_days": 185,
+  "n_days": 187,
   "window_days": 365,
   "entries": [
-    {
-      "date": "2026-10-28",
-      "moon_age": 16.6,
-      "phase": "満月大潮",
-      "seen": true,
-      "size": "large",
-      "size_num": 4,
-      "vis_hi": 15.0,
-      "wt_hi": 25.0,
-      "tropical_count": 0
-    },
-    {
-      "date": "2026-10-29",
-      "moon_age": 17.6,
-      "phase": "中潮",
-      "seen": true,
-      "size": "medium",
-      "size_num": 3,
-      "vis_hi": 10.0,
-      "wt_hi": 23.0,
-      "tropical_count": 0
-    },
-    {
-      "date": "2026-10-30",
-      "moon_age": 18.6,
-      "phase": "中潮",
-      "seen": true,
-      "size": "medium",
-      "size_num": 3,
-      "vis_hi": 5.0,
-      "wt_hi": 23.0,
-      "tropical_count": 1
-    },
-    {
-      "date": "2026-11-02",
-      "moon_age": 21.6,
-      "phase": "中潮",
-      "seen": true,
-      "size": "medium",
-      "size_num": 3,
-      "vis_hi": 8.0,
-      "wt_hi": 22.0,
-      "tropical_count": 0
-    },
     {
       "date": "2026-11-03",
       "moon_age": 22.6,
@@ -179,6 +135,50 @@
       "vis_hi": 15.0,
       "wt_hi": 23.0,
       "tropical_count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "moon_age": 3.6,
+      "phase": "中潮",
+      "seen": true,
+      "size": "medium",
+      "size_num": 3,
+      "vis_hi": 15.0,
+      "wt_hi": 23.0,
+      "tropical_count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "moon_age": 6.6,
+      "phase": "小潮",
+      "seen": true,
+      "size": "large",
+      "size_num": 4,
+      "vis_hi": 15.0,
+      "wt_hi": 22.0,
+      "tropical_count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "moon_age": 7.6,
+      "phase": "小潮",
+      "seen": true,
+      "size": "large",
+      "size_num": 4,
+      "vis_hi": 20.0,
+      "wt_hi": 22.0,
+      "tropical_count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "moon_age": 9.6,
+      "phase": "長潮",
+      "seen": true,
+      "size": "large",
+      "size_num": 4,
+      "vis_hi": 15.0,
+      "wt_hi": 20.0,
+      "tropical_count": 0
     }
   ],
   "phase_summary": [
@@ -194,6 +194,17 @@
       "large_rate": 0.552
     },
     {
+      "phase": "小潮",
+      "days": 23,
+      "seen_days": 20,
+      "encounter_rate": 0.8695652173913043,
+      "avg_size": 3.217391304347826,
+      "n_known_size": 23,
+      "weighted_size": 3.02,
+      "large_days": 14,
+      "large_rate": 0.609
+    },
+    {
       "phase": "新月大潮",
       "days": 28,
       "seen_days": 26,
@@ -205,48 +216,37 @@
       "large_rate": 0.5
     },
     {
-      "phase": "小潮",
-      "days": 22,
+      "phase": "若潮",
+      "days": 20,
       "seen_days": 19,
-      "encounter_rate": 0.8636363636363636,
-      "avg_size": 3.1363636363636362,
-      "n_known_size": 22,
-      "weighted_size": 2.9,
-      "large_days": 12,
-      "large_rate": 0.545
+      "encounter_rate": 0.95,
+      "avg_size": 3.3,
+      "n_known_size": 20,
+      "weighted_size": 2.92,
+      "large_days": 9,
+      "large_rate": 0.45
     },
     {
       "phase": "中潮",
-      "days": 61,
-      "seen_days": 58,
-      "encounter_rate": 0.9508196721311475,
-      "avg_size": 3.2666666666666666,
-      "n_known_size": 60,
-      "weighted_size": 2.9,
+      "days": 62,
+      "seen_days": 59,
+      "encounter_rate": 0.9516129032258065,
+      "avg_size": 3.262295081967213,
+      "n_known_size": 61,
+      "weighted_size": 2.89,
       "large_days": 28,
-      "large_rate": 0.467
+      "large_rate": 0.459
     },
     {
       "phase": "長潮",
-      "days": 23,
-      "seen_days": 21,
-      "encounter_rate": 0.9130434782608695,
-      "avg_size": 3.1739130434782608,
-      "n_known_size": 23,
-      "weighted_size": 2.82,
-      "large_days": 10,
-      "large_rate": 0.435
-    },
-    {
-      "phase": "若潮",
-      "days": 21,
-      "seen_days": 19,
-      "encounter_rate": 0.9047619047619048,
-      "avg_size": 3.142857142857143,
-      "n_known_size": 21,
-      "weighted_size": 2.79,
-      "large_days": 9,
-      "large_rate": 0.429
+      "days": 24,
+      "seen_days": 22,
+      "encounter_rate": 0.9166666666666666,
+      "avg_size": 3.2083333333333335,
+      "n_known_size": 24,
+      "weighted_size": 2.86,
+      "large_days": 11,
+      "large_rate": 0.458
     }
   ]
 }

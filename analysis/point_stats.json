@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T20:18:08.237023+09:00",
+ "generated_at": "2026-12-20T08:57:05.174898+09:00",
  "source": "data/dive_logs_structured_full.json",
- "n_known_articles": 2443,
+ "n_known_articles": 2447,
  "n_unknown_articles": 930,
  "definition": "P(article reports a sighting | explicitly visited point, known seen label). Unknown excluded. Multi-point articles do not confirm the exact sighting location.",
- "n_articles_used": 3373,
+ "n_articles_used": 3377,
  "baseline_rate": 0.964,
  "alias_table": {
   "kame_ne": [
@@ -82,19 +82,19 @@
  "points": {
   "kame_ne": {
    "overall": {
-    "n": 2142,
-    "seen": 2064,
+    "n": 2146,
+    "seen": 2068,
     "unknown": 728,
-    "total": 2870,
-    "rate": 0.9636,
+    "total": 2874,
+    "rate": 0.9637,
     "reliable": true
    },
    "by_tide_name": {
     "中潮": {
-     "n": 778,
-     "seen": 745,
+     "n": 779,
+     "seen": 746,
      "unknown": 246,
-     "total": 1024,
+     "total": 1025,
      "rate": 0.9576,
      "reliable": true
     },
@@ -107,19 +107,19 @@
      "reliable": true
     },
     "小潮": {
-     "n": 376,
-     "seen": 359,
+     "n": 378,
+     "seen": 361,
      "unknown": 114,
-     "total": 490,
-     "rate": 0.9548,
+     "total": 492,
+     "rate": 0.955,
      "reliable": true
     },
     "若潮": {
-     "n": 130,
-     "seen": 129,
+     "n": 131,
+     "seen": 130,
      "unknown": 39,
-     "total": 169,
-     "rate": 0.9923,
+     "total": 170,
+     "rate": 0.9924,
      "reliable": true
     },
     "長潮": {
@@ -157,11 +157,11 @@
      "reliable": true
     },
     "12": {
-     "n": 95,
-     "seen": 90,
+     "n": 99,
+     "seen": 94,
      "unknown": 36,
-     "total": 131,
-     "rate": 0.9474,
+     "total": 135,
+     "rate": 0.9495,
      "reliable": true
     },
     "2": {
@@ -231,11 +231,11 @@
    },
    "by_flow": {
     "down": {
-     "n": 1096,
-     "seen": 1075,
+     "n": 1100,
+     "seen": 1079,
      "unknown": 263,
-     "total": 1359,
-     "rate": 0.9808,
+     "total": 1363,
+     "rate": 0.9809,
      "reliable": true
     },
     "up": {
@@ -257,11 +257,11 @@
      "reliable": true
     },
     "nNLM": {
-     "n": 423,
-     "seen": 387,
+     "n": 427,
+     "seen": 391,
      "unknown": 155,
-     "total": 578,
-     "rate": 0.9149,
+     "total": 582,
+     "rate": 0.9157,
      "reliable": true
     },
     "oNLM": {
@@ -284,10 +284,10 @@
   },
   "jab_ne": {
    "overall": {
-    "n": 1051,
-    "seen": 1025,
+    "n": 1052,
+    "seen": 1026,
     "unknown": 299,
-    "total": 1350,
+    "total": 1351,
     "rate": 0.9753,
     "reliable": true
    },
@@ -309,11 +309,11 @@
      "reliable": true
     },
     "小潮": {
-     "n": 189,
-     "seen": 184,
+     "n": 190,
+     "seen": 185,
      "unknown": 54,
-     "total": 243,
-     "rate": 0.9735,
+     "total": 244,
+     "rate": 0.9737,
      "reliable": true
     },
     "若潮": {
@@ -359,10 +359,10 @@
      "reliable": true
     },
     "12": {
-     "n": 67,
-     "seen": 67,
+     "n": 68,
+     "seen": 68,
      "unknown": 11,
-     "total": 78,
+     "total": 79,
      "rate": 1.0,
      "reliable": true
     },
@@ -433,10 +433,10 @@
    },
    "by_flow": {
     "down": {
-     "n": 781,
-     "seen": 766,
+     "n": 782,
+     "seen": 767,
      "unknown": 192,
-     "total": 973,
+     "total": 974,
      "rate": 0.9808,
      "reliable": true
     },
@@ -459,11 +459,11 @@
      "reliable": true
     },
     "nNLM": {
-     "n": 127,
-     "seen": 117,
+     "n": 128,
+     "seen": 118,
      "unknown": 53,
-     "total": 180,
-     "rate": 0.9213,
+     "total": 181,
+     "rate": 0.9219,
      "reliable": true
     },
     "oNLM": {
