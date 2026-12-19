@@ -1,0 +1,567 @@
+{
+ "issued_at": "2026-12-20T08:57:27.506162+09:00",
+ "generated_at": "2026-12-20T08:57:08.578917+09:00",
+ "model_version": "2026-11-fresh-inputs-v2",
+ "git_commit": "b00bc3018b395606d6675b94b7077b45b30d909b",
+ "forecast_sha256": "db8b5f2fe578e33d5cf51c4a450b50621ec8001457198673bfd960de9acfb408",
+ "current_method": "smoc (潮汐込み・再加算なし、島周辺の局所流は未校正)",
+ "days": [
+  {
+   "date": "2026-12-21",
+   "lead_days": 1,
+   "predicted": {
+    "seen_probability": 0.9536,
+    "large_probability": 0.4038,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.5,
+    "size_label": "大群(100+)",
+    "count_est": 105,
+    "visibility_m": 13.5,
+    "water_temp": 19.3,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "points": [
+     "jab_ne",
+     "zabu_ne",
+     "mitsu_ne"
+    ],
+    "avg_anomaly": -0.57,
+    "avg_current_kmh": 0.37,
+    "max_wave": 2.6,
+    "max_wind": 15.1,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [
+      "2026-12-19"
+     ],
+     "latest_date": "2026-12-19",
+     "age_days": 2.0
+    },
+    "score": 85.9
+   },
+   "recommendation": {
+    "best_point": "jab_ne",
+    "best_point_score": 0.448,
+    "best_point_evidence": {
+     "stats_key": "jab_ne",
+     "tide_name": {
+      "name": "中潮",
+      "rate": 0.9699,
+      "n": 365
+     },
+     "month": {
+      "month": 12,
+      "rate": 1.0,
+      "n": 68
+     }
+    },
+    "top3_points": [
+     {
+      "point": "jab_ne",
+      "score": 0.448
+     },
+     {
+      "point": "zabu_ne",
+      "score": 0.44
+     },
+     {
+      "point": "mitsu_ne",
+      "score": 0.437
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "lead_days": 2,
+   "predicted": {
+    "seen_probability": 0.9585,
+    "large_probability": 0.4253,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.48,
+    "size_label": "中群(50前後)",
+    "count_est": 103,
+    "visibility_m": 13.7,
+    "water_temp": 18.7,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "points": [
+     "zabu_ne",
+     "jab_ne",
+     "A_point"
+    ],
+    "avg_anomaly": -0.79,
+    "avg_current_kmh": 0.57,
+    "max_wave": 1.9,
+    "max_wind": 13.5,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [
+      "2026-12-19"
+     ],
+     "latest_date": "2026-12-19",
+     "age_days": 3.0
+    },
+    "score": 85.9
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.45,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 26
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.45
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.443
+     },
+     {
+      "point": "A_point",
+      "score": 0.431
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "lead_days": 3,
+   "predicted": {
+    "seen_probability": 0.9647,
+    "large_probability": 0.5586,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.4,
+    "size_label": "中群(50前後)",
+    "count_est": 96,
+    "visibility_m": 13.2,
+    "water_temp": 19.5,
+    "weather_risk": 0.0,
+    "sea_status": "海況基準内・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "zabu_ne",
+     "jab_ne",
+     "A_point"
+    ],
+    "avg_anomaly": 0.25,
+    "avg_current_kmh": 1.43,
+    "max_wave": 1.16,
+    "max_wind": 5.9,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 4.0
+    },
+    "score": 51.1
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.45,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 26
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.45
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.444
+     },
+     {
+      "point": "A_point",
+      "score": 0.432
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "lead_days": 4,
+   "predicted": {
+    "seen_probability": 0.9632,
+    "large_probability": 0.5191,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.35,
+    "size_label": "中群(50前後)",
+    "count_est": 92,
+    "visibility_m": 13.6,
+    "water_temp": 18.9,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "zabu_ne",
+     "jab_ne",
+     "A_point"
+    ],
+    "avg_anomaly": -0.38,
+    "avg_current_kmh": 1.47,
+    "max_wave": 1.56,
+    "max_wind": 8.7,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 5.0
+    },
+    "score": 50.0
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.449,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 26
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.449
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.442
+     },
+     {
+      "point": "A_point",
+      "score": 0.437
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "lead_days": 5,
+   "predicted": {
+    "seen_probability": 0.9686,
+    "large_probability": 0.5163,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.38,
+    "size_label": "中群(50前後)",
+    "count_est": 95,
+    "visibility_m": 14.1,
+    "water_temp": 20.2,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "zabu_ne",
+     "jab_ne",
+     "A_point"
+    ],
+    "avg_anomaly": 0.64,
+    "avg_current_kmh": 1.66,
+    "max_wave": 1.76,
+    "max_wind": 8.4,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 6.0
+    },
+    "score": 50.1
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.449,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 26
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.449
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.442
+     },
+     {
+      "point": "A_point",
+      "score": 0.435
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "lead_days": 6,
+   "predicted": {
+    "seen_probability": 0.9785,
+    "large_probability": 0.4879,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.45,
+    "size_label": "中群(50前後)",
+    "count_est": 101,
+    "visibility_m": 14.5,
+    "water_temp": 20.1,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "points": [
+     "higashi_ne",
+     "kita_ne",
+     "A_point"
+    ],
+    "avg_anomaly": 0.69,
+    "avg_current_kmh": 2.97,
+    "max_wave": 2.58,
+    "max_wind": 17.9,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 7.0
+    },
+    "score": 86.0
+   },
+   "recommendation": {
+    "best_point": "higashi_ne",
+    "best_point_score": 0.474,
+    "best_point_evidence": {
+     "stats_key": "kame_ne",
+     "tide_name": {
+      "name": "中潮",
+      "rate": 0.9576,
+      "n": 779
+     },
+     "month": {
+      "month": 12,
+      "rate": 0.9495,
+      "n": 99
+     },
+     "flow": {
+      "flow": "down",
+      "rate": 0.9809,
+      "n": 1100
+     }
+    },
+    "top3_points": [
+     {
+      "point": "higashi_ne",
+      "score": 0.474
+     },
+     {
+      "point": "kita_ne",
+      "score": 0.467
+     },
+     {
+      "point": "A_point",
+      "score": 0.46
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "lead_days": 7,
+   "predicted": {
+    "seen_probability": 0.9775,
+    "large_probability": 0.4931,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.45,
+    "size_label": "中群(50前後)",
+    "count_est": 100,
+    "visibility_m": 12.9,
+    "water_temp": 19.5,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "points": [
+     "kita_ne",
+     "higashi_ne",
+     "A_point"
+    ],
+    "avg_anomaly": 0.22,
+    "avg_current_kmh": 3.16,
+    "max_wave": 2.16,
+    "max_wind": 14.5,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 8.0
+    },
+    "score": 85.8
+   },
+   "recommendation": {
+    "best_point": "kita_ne",
+    "best_point_score": 0.46,
+    "best_point_evidence": {
+     "stats_key": "kame_ne",
+     "tide_name": {
+      "name": "中潮",
+      "rate": 0.9576,
+      "n": 779
+     },
+     "month": {
+      "month": 12,
+      "rate": 0.9495,
+      "n": 99
+     },
+     "flow": {
+      "flow": "down",
+      "rate": 0.9809,
+      "n": 1100
+     }
+    },
+    "top3_points": [
+     {
+      "point": "kita_ne",
+      "score": 0.46
+     },
+     {
+      "point": "higashi_ne",
+      "score": 0.459
+     },
+     {
+      "point": "A_point",
+      "score": 0.456
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "lead_days": 8,
+   "predicted": {
+    "seen_probability": 0.9764,
+    "large_probability": 0.4987,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.44,
+    "size_label": "中群(50前後)",
+    "count_est": 100,
+    "visibility_m": 12.9,
+    "water_temp": 19.2,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "mitsu_ne",
+     "A_point",
+     "kita_ne"
+    ],
+    "avg_anomaly": -0.26,
+    "avg_current_kmh": 2.87,
+    "max_wave": 1.92,
+    "max_wind": 12.6,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 9.0
+    },
+    "score": 49.0
+   },
+   "recommendation": {
+    "best_point": "mitsu_ne",
+    "best_point_score": 0.447,
+    "best_point_evidence": {
+     "stats_key": "mitsu_ne",
+     "tide_name": {
+      "name": "中潮",
+      "rate": 1.0,
+      "n": 32
+     }
+    },
+    "top3_points": [
+     {
+      "point": "mitsu_ne",
+      "score": 0.447
+     },
+     {
+      "point": "A_point",
+      "score": 0.446
+     },
+     {
+      "point": "kita_ne",
+      "score": 0.443
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   }
+  }
+ ]
+}
