@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:57:27.541257+09:00",
+ "generated_at": "2026-12-21T09:33:43.446928+09:00",
  "evaluation_type": "issued",
  "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
  "method": "保存した発表時点の予報を評価。同じ対象日・予測日数では最初の発表を採用。未観測は採点しません。",
@@ -1286,9 +1286,9 @@
    "point_top3_hit_rate": null
   },
   "8": {
-   "n_days": 25,
+   "n_days": 26,
    "n_evaluated": 17,
-   "n_no_report": 8,
+   "n_no_report": 9,
    "n_seen_days": 13,
    "n_unknown_seen": 4,
    "n_size_days": 13,
@@ -19028,6 +19028,75 @@
      "hammers"
     ]
    }
+  },
+  {
+   "date": "2026-12-20",
+   "lead_days": 8,
+   "predicted": {
+    "seen_probability": 0.9652,
+    "large_probability": 0.3951,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.22,
+    "size_label": "中群(50前後)",
+    "count_est": 80,
+    "visibility_m": 12.8,
+    "water_temp": 21.1,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "mitsu_ne",
+     "kado_ne",
+     "jab_ne"
+    ],
+    "avg_anomaly": 1.25,
+    "avg_current_kmh": 1.13,
+    "max_wave": 3.14,
+    "max_wind": 16.7,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-12",
+     "age_days": 8.0
+    },
+    "score": 48.6
+   },
+   "recommendation": {
+    "best_point": "mitsu_ne",
+    "best_point_score": 0.452,
+    "best_point_evidence": {
+     "stats_key": "mitsu_ne",
+     "tide_name": {
+      "name": "中潮",
+      "rate": 1.0,
+      "n": 32
+     }
+    },
+    "top3_points": [
+     {
+      "point": "mitsu_ne",
+      "score": 0.452
+     },
+     {
+      "point": "kado_ne",
+      "score": 0.446
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.433
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9743589743589743,
+    "persistence": null,
+    "seasonal_large": 0.40350877192982454
+   },
+   "issued_at": "2026-12-12T20:18:28.709717+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": null
   }
  ]
 }
