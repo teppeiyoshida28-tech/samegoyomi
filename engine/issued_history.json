@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:33:54.840147+09:00",
+ "generated_at": "2026-12-22T11:47:10.605278+09:00",
  "evaluation_type": "issued",
  "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
  "method": "保存した発表時点の予報を評価。同じ対象日・予測日数では最初の発表を採用。未観測は採点しません。",
@@ -157,9 +157,9 @@
    "point_top3_hit_rate": null
   },
   "1": {
-   "n_days": 26,
+   "n_days": 27,
    "n_evaluated": 17,
-   "n_no_report": 9,
+   "n_no_report": 10,
    "n_seen_days": 13,
    "n_unknown_seen": 4,
    "n_size_days": 13,
@@ -19095,6 +19095,82 @@
     "seasonal_large": 0.40350877192982454
    },
    "issued_at": "2026-12-12T20:18:28.709717+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": null
+  },
+  {
+   "date": "2026-12-21",
+   "lead_days": 1,
+   "predicted": {
+    "seen_probability": 0.9536,
+    "large_probability": 0.4038,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.5,
+    "size_label": "大群(100+)",
+    "count_est": 105,
+    "visibility_m": 13.5,
+    "water_temp": 19.3,
+    "weather_risk": 1.0,
+    "sea_status": "海況基準超過・出航判断は現地確認",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "points": [
+     "jab_ne",
+     "zabu_ne",
+     "mitsu_ne"
+    ],
+    "avg_anomaly": -0.57,
+    "avg_current_kmh": 0.37,
+    "max_wave": 2.6,
+    "max_wind": 15.1,
+    "diveable": false,
+    "observation_basis": {
+     "recent_dates": [
+      "2026-12-19"
+     ],
+     "latest_date": "2026-12-19",
+     "age_days": 2.0
+    },
+    "score": 85.9
+   },
+   "recommendation": {
+    "best_point": "jab_ne",
+    "best_point_score": 0.448,
+    "best_point_evidence": {
+     "stats_key": "jab_ne",
+     "tide_name": {
+      "name": "中潮",
+      "rate": 0.9699,
+      "n": 365
+     },
+     "month": {
+      "month": 12,
+      "rate": 1.0,
+      "n": 68
+     }
+    },
+    "top3_points": [
+     {
+      "point": "jab_ne",
+      "score": 0.448
+     },
+     {
+      "point": "zabu_ne",
+      "score": 0.44
+     },
+     {
+      "point": "mitsu_ne",
+      "score": 0.437
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   },
+   "issued_at": "2026-12-20T08:57:27.506162+09:00",
    "model_version": "2026-11-fresh-inputs-v2",
    "actual": null
   }
