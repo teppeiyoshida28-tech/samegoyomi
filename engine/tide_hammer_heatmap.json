@@ -1,20 +1,9 @@
 {
-  "generated_at": "2026-12-22T11:47:09.609905+09:00",
+  "generated_at": "2026-12-23T10:32:17.245681+09:00",
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
   "n_days": 185,
   "window_days": 365,
   "entries": [
-    {
-      "date": "2026-11-03",
-      "moon_age": 22.6,
-      "phase": "小潮",
-      "seen": true,
-      "size": "large",
-      "size_num": 4,
-      "vis_hi": 15.0,
-      "wt_hi": 22.0,
-      "tropical_count": 0
-    },
     {
       "date": "2026-11-08",
       "moon_age": 27.6,
@@ -179,14 +168,25 @@
       "vis_hi": 15.0,
       "wt_hi": 20.0,
       "tropical_count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "moon_age": 12.6,
+      "phase": "満月大潮",
+      "seen": true,
+      "size": null,
+      "size_num": null,
+      "vis_hi": 20.0,
+      "wt_hi": 20.0,
+      "tropical_count": 0
     }
   ],
   "phase_summary": [
     {
       "phase": "満月大潮",
-      "days": 30,
-      "seen_days": 28,
-      "encounter_rate": 0.9333333333333333,
+      "days": 31,
+      "seen_days": 29,
+      "encounter_rate": 0.9354838709677419,
       "avg_size": 3.3448275862068964,
       "n_known_size": 29,
       "weighted_size": 3.06,
@@ -228,9 +228,9 @@
     },
     {
       "phase": "中潮",
-      "days": 62,
-      "seen_days": 59,
-      "encounter_rate": 0.9516129032258065,
+      "days": 61,
+      "seen_days": 58,
+      "encounter_rate": 0.9508196721311475,
       "avg_size": 3.262295081967213,
       "n_known_size": 61,
       "weighted_size": 2.89,
