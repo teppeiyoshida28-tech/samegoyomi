@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-23T10:32:18+09:00",
-  "expires_at": "2026-12-24T22:32:18+09:00",
+  "retrieved_at": "2026-12-23T10:35:39+09:00",
+  "expires_at": "2026-12-24T22:35:39+09:00",
   "status": "partial",
   "source": {
     "provider": "Open-Meteo",
