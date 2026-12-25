@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:39:01.239652+09:00",
+ "generated_at": "2026-12-25T10:30:14.648522+09:00",
  "evaluation_type": "issued",
  "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
  "method": "保存した発表時点の予報を評価。同じ対象日・予測日数では最初の発表を採用。未観測は採点しません。",
@@ -157,78 +157,78 @@
    "point_top3_hit_rate": null
   },
   "1": {
-   "n_days": 29,
-   "n_evaluated": 19,
+   "n_days": 30,
+   "n_evaluated": 20,
    "n_no_report": 10,
-   "n_seen_days": 15,
+   "n_seen_days": 16,
    "n_unknown_seen": 4,
-   "n_size_days": 14,
-   "n_tier_days": 14,
-   "seen_hit_rate": 0.9333,
+   "n_size_days": 15,
+   "n_tier_days": 15,
+   "seen_hit_rate": 0.9375,
    "seen_metrics": {
-    "n": 15,
-    "positive": 14,
+    "n": 16,
+    "positive": 15,
     "negative": 1,
-    "accuracy": 0.9333,
+    "accuracy": 0.9375,
     "balanced_accuracy": 0.5,
-    "brier": 0.0637,
-    "auc": 0.5,
+    "brier": 0.0598,
+    "auc": 0.5333,
     "recall": 1.0,
     "specificity": 0.0,
     "calibration": [
      {
-      "n": 15,
-      "predicted": 0.954,
-      "observed": 0.933
+      "n": 16,
+      "predicted": 0.955,
+      "observed": 0.938
      }
     ]
    },
    "baselines": {
     "always_seen": {
-     "n": 15,
-     "positive": 14,
+     "n": 16,
+     "positive": 15,
      "negative": 1,
-     "accuracy": 0.9333,
+     "accuracy": 0.9375,
      "balanced_accuracy": 0.5,
-     "brier": 0.0667,
+     "brier": 0.0625,
      "auc": 0.5,
      "recall": 1.0,
      "specificity": 0.0,
      "calibration": [
       {
-       "n": 15,
+       "n": 16,
        "predicted": 1.0,
-       "observed": 0.933
+       "observed": 0.938
       }
      ]
     },
     "seasonal": {
-     "n": 15,
-     "positive": 14,
+     "n": 16,
+     "positive": 15,
      "negative": 1,
-     "accuracy": 0.9333,
+     "accuracy": 0.9375,
      "balanced_accuracy": 0.5,
-     "brier": 0.0628,
-     "auc": 0.4286,
+     "brier": 0.0589,
+     "auc": 0.4667,
      "recall": 1.0,
      "specificity": 0.0,
      "calibration": [
       {
-       "n": 15,
+       "n": 16,
        "predicted": 0.964,
-       "observed": 0.933
+       "observed": 0.938
       }
      ]
     },
     "persistence": {
-     "n": 7,
-     "positive": 6,
+     "n": 8,
+     "positive": 7,
      "negative": 1,
-     "accuracy": 0.7143,
-     "balanced_accuracy": 0.4167,
-     "brier": 0.2857,
-     "auc": 0.4167,
-     "recall": 0.8333,
+     "accuracy": 0.75,
+     "balanced_accuracy": 0.4286,
+     "brier": 0.25,
+     "auc": 0.4286,
+     "recall": 0.8571,
      "specificity": 0.0,
      "calibration": [
       {
@@ -237,40 +237,40 @@
        "observed": 1
       },
       {
-       "n": 6,
+       "n": 7,
        "predicted": 1.0,
-       "observed": 0.833
+       "observed": 0.857
       }
      ]
     },
     "model_on_persistence_days": {
-     "n": 7,
-     "positive": 6,
+     "n": 8,
+     "positive": 7,
      "negative": 1,
-     "accuracy": 0.8571,
+     "accuracy": 0.875,
      "balanced_accuracy": 0.5,
-     "brier": 0.1327,
-     "auc": 0.5,
+     "brier": 0.1162,
+     "auc": 0.5714,
      "recall": 1.0,
      "specificity": 0.0,
      "calibration": [
       {
-       "n": 7,
-       "predicted": 0.958,
-       "observed": 0.857
+       "n": 8,
+       "predicted": 0.96,
+       "observed": 0.875
       }
      ]
     }
    },
    "large_metrics": {
-    "n": 14,
-    "positive": 5,
+    "n": 15,
+    "positive": 6,
     "negative": 9,
-    "accuracy": 0.4286,
-    "balanced_accuracy": 0.4667,
-    "brier": 0.2677,
-    "auc": 0.5333,
-    "recall": 0.6,
+    "accuracy": 0.4667,
+    "balanced_accuracy": 0.5,
+    "brier": 0.2631,
+    "auc": 0.5185,
+    "recall": 0.6667,
     "specificity": 0.3333,
     "calibration": [
      {
@@ -279,9 +279,9 @@
       "observed": 0
      },
      {
-      "n": 8,
-      "predicted": 0.524,
-      "observed": 0.375
+      "n": 9,
+      "predicted": 0.527,
+      "observed": 0.444
      },
      {
       "n": 5,
@@ -291,13 +291,13 @@
     ]
    },
    "large_baseline": {
-    "n": 14,
-    "positive": 5,
+    "n": 15,
+    "positive": 6,
     "negative": 9,
-    "accuracy": 0.6429,
+    "accuracy": 0.6,
     "balanced_accuracy": 0.5,
-    "brier": 0.2329,
-    "auc": 0.2778,
+    "brier": 0.2398,
+    "auc": 0.3889,
     "recall": 0.0,
     "specificity": 1.0,
     "calibration": [
@@ -307,53 +307,53 @@
       "observed": 0
      },
      {
-      "n": 13,
-      "predicted": 0.408,
-      "observed": 0.385
+      "n": 14,
+      "predicted": 0.409,
+      "observed": 0.429
      }
     ]
    },
-   "tier_exact_rate": 0.2143,
-   "tier_within1_rate": 0.5714,
-   "size_exact_rate": 0.5714,
-   "size_within1_rate": 0.9286,
-   "size_correlation": 0.2311,
-   "visibility_mae_m": 3.8059,
-   "water_temp_mae_c": 1.1941,
+   "tier_exact_rate": 0.2,
+   "tier_within1_rate": 0.5333,
+   "size_exact_rate": 0.5333,
+   "size_within1_rate": 0.9333,
+   "size_correlation": 0.2227,
+   "visibility_mae_m": 3.7278,
+   "water_temp_mae_c": 1.1833,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
   "2": {
-   "n_days": 28,
-   "n_evaluated": 21,
+   "n_days": 29,
+   "n_evaluated": 22,
    "n_no_report": 7,
-   "n_seen_days": 15,
+   "n_seen_days": 16,
    "n_unknown_seen": 6,
-   "n_size_days": 14,
-   "n_tier_days": 14,
+   "n_size_days": 15,
+   "n_tier_days": 15,
    "seen_hit_rate": 1.0,
    "seen_metrics": {
-    "n": 15,
-    "positive": 15,
+    "n": 16,
+    "positive": 16,
     "negative": 0,
     "accuracy": 1.0,
     "balanced_accuracy": null,
-    "brier": 0.0032,
+    "brier": 0.003,
     "auc": null,
     "recall": 1.0,
     "specificity": null,
     "calibration": [
      {
-      "n": 15,
-      "predicted": 0.949,
+      "n": 16,
+      "predicted": 0.95,
       "observed": 1
      }
     ]
    },
    "baselines": {
     "always_seen": {
-     "n": 15,
-     "positive": 15,
+     "n": 16,
+     "positive": 16,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
@@ -363,15 +363,15 @@
      "specificity": null,
      "calibration": [
       {
-       "n": 15,
+       "n": 16,
        "predicted": 1.0,
        "observed": 1
       }
      ]
     },
     "seasonal": {
-     "n": 15,
-     "positive": 15,
+     "n": 16,
+     "positive": 16,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
@@ -381,8 +381,8 @@
      "specificity": null,
      "calibration": [
       {
-       "n": 15,
-       "predicted": 0.963,
+       "n": 16,
+       "predicted": 0.964,
        "observed": 1
       }
      ]
@@ -430,20 +430,20 @@
     }
    },
    "large_metrics": {
-    "n": 14,
-    "positive": 5,
+    "n": 15,
+    "positive": 6,
     "negative": 9,
-    "accuracy": 0.5,
+    "accuracy": 0.5333,
     "balanced_accuracy": 0.6111,
-    "brier": 0.243,
-    "auc": 0.7778,
+    "brier": 0.2414,
+    "auc": 0.7222,
     "recall": 1.0,
     "specificity": 0.2222,
     "calibration": [
      {
-      "n": 9,
-      "predicted": 0.52,
-      "observed": 0.222
+      "n": 10,
+      "predicted": 0.521,
+      "observed": 0.3
      },
      {
       "n": 5,
@@ -453,13 +453,13 @@
     ]
    },
    "large_baseline": {
-    "n": 14,
-    "positive": 5,
+    "n": 15,
+    "positive": 6,
     "negative": 9,
-    "accuracy": 0.6429,
+    "accuracy": 0.6,
     "balanced_accuracy": 0.5,
-    "brier": 0.2332,
-    "auc": 0.4889,
+    "brier": 0.2401,
+    "auc": 0.5648,
     "recall": 0.0,
     "specificity": 1.0,
     "calibration": [
@@ -469,53 +469,53 @@
       "observed": 0.5
      },
      {
-      "n": 12,
-      "predicted": 0.409,
-      "observed": 0.333
+      "n": 13,
+      "predicted": 0.41,
+      "observed": 0.385
      }
     ]
    },
-   "tier_exact_rate": 0.2143,
-   "tier_within1_rate": 0.5714,
-   "size_exact_rate": 0.7143,
+   "tier_exact_rate": 0.2,
+   "tier_within1_rate": 0.5333,
+   "size_exact_rate": 0.6667,
    "size_within1_rate": 1,
-   "size_correlation": 0.3792,
-   "visibility_mae_m": 5.1235,
-   "water_temp_mae_c": 0.9765,
+   "size_correlation": 0.3739,
+   "visibility_mae_m": 4.9056,
+   "water_temp_mae_c": 1.0167,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
   "3": {
-   "n_days": 27,
-   "n_evaluated": 15,
+   "n_days": 28,
+   "n_evaluated": 16,
    "n_no_report": 12,
-   "n_seen_days": 12,
+   "n_seen_days": 13,
    "n_unknown_seen": 3,
-   "n_size_days": 12,
-   "n_tier_days": 12,
+   "n_size_days": 13,
+   "n_tier_days": 13,
    "seen_hit_rate": 1.0,
    "seen_metrics": {
-    "n": 12,
-    "positive": 12,
+    "n": 13,
+    "positive": 13,
     "negative": 0,
     "accuracy": 1.0,
     "balanced_accuracy": null,
-    "brier": 0.0029,
+    "brier": 0.0028,
     "auc": null,
     "recall": 1.0,
     "specificity": null,
     "calibration": [
      {
-      "n": 12,
-      "predicted": 0.949,
+      "n": 13,
+      "predicted": 0.95,
       "observed": 1
      }
     ]
    },
    "baselines": {
     "always_seen": {
-     "n": 12,
-     "positive": 12,
+     "n": 13,
+     "positive": 13,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
@@ -525,26 +525,26 @@
      "specificity": null,
      "calibration": [
       {
-       "n": 12,
+       "n": 13,
        "predicted": 1.0,
        "observed": 1
       }
      ]
     },
     "seasonal": {
-     "n": 12,
-     "positive": 12,
+     "n": 13,
+     "positive": 13,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
-     "brier": 0.0017,
+     "brier": 0.0016,
      "auc": null,
      "recall": 1.0,
      "specificity": null,
      "calibration": [
       {
-       "n": 12,
-       "predicted": 0.959,
+       "n": 13,
+       "predicted": 0.96,
        "observed": 1
       }
      ]
@@ -592,20 +592,20 @@
     }
    },
    "large_metrics": {
-    "n": 12,
-    "positive": 4,
+    "n": 13,
+    "positive": 5,
     "negative": 8,
-    "accuracy": 0.5,
+    "accuracy": 0.5385,
     "balanced_accuracy": 0.625,
-    "brier": 0.2849,
-    "auc": 0.625,
+    "brier": 0.2769,
+    "auc": 0.6,
     "recall": 1.0,
     "specificity": 0.25,
     "calibration": [
      {
-      "n": 6,
-      "predicted": 0.516,
-      "observed": 0.167
+      "n": 7,
+      "predicted": 0.524,
+      "observed": 0.286
      },
      {
       "n": 6,
@@ -615,64 +615,64 @@
     ]
    },
    "large_baseline": {
-    "n": 12,
-    "positive": 4,
+    "n": 13,
+    "positive": 5,
     "negative": 8,
-    "accuracy": 0.6667,
+    "accuracy": 0.6154,
     "balanced_accuracy": 0.5,
-    "brier": 0.2303,
-    "auc": 0.125,
+    "brier": 0.2385,
+    "auc": 0.2875,
     "recall": 0.0,
     "specificity": 1.0,
     "calibration": [
      {
-      "n": 12,
-      "predicted": 0.409,
-      "observed": 0.333
+      "n": 13,
+      "predicted": 0.41,
+      "observed": 0.385
      }
     ]
    },
-   "tier_exact_rate": 0.0833,
-   "tier_within1_rate": 0.4167,
-   "size_exact_rate": 0.5,
+   "tier_exact_rate": 0.0769,
+   "tier_within1_rate": 0.3846,
+   "size_exact_rate": 0.4615,
    "size_within1_rate": 1,
-   "size_correlation": -0.1918,
-   "visibility_mae_m": 3.8231,
-   "water_temp_mae_c": 0.9769,
+   "size_correlation": -0.1663,
+   "visibility_mae_m": 3.65,
+   "water_temp_mae_c": 1.0214,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
   "4": {
-   "n_days": 26,
-   "n_evaluated": 18,
+   "n_days": 27,
+   "n_evaluated": 19,
    "n_no_report": 8,
-   "n_seen_days": 14,
+   "n_seen_days": 15,
    "n_unknown_seen": 4,
-   "n_size_days": 14,
-   "n_tier_days": 14,
+   "n_size_days": 15,
+   "n_tier_days": 15,
    "seen_hit_rate": 1.0,
    "seen_metrics": {
-    "n": 14,
-    "positive": 14,
+    "n": 15,
+    "positive": 15,
     "negative": 0,
     "accuracy": 1.0,
     "balanced_accuracy": null,
-    "brier": 0.0032,
+    "brier": 0.0031,
     "auc": null,
     "recall": 1.0,
     "specificity": null,
     "calibration": [
      {
-      "n": 14,
-      "predicted": 0.949,
+      "n": 15,
+      "predicted": 0.95,
       "observed": 1
      }
     ]
    },
    "baselines": {
     "always_seen": {
-     "n": 14,
-     "positive": 14,
+     "n": 15,
+     "positive": 15,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
@@ -682,39 +682,39 @@
      "specificity": null,
      "calibration": [
       {
-       "n": 14,
+       "n": 15,
        "predicted": 1.0,
        "observed": 1
       }
      ]
     },
     "seasonal": {
-     "n": 14,
-     "positive": 14,
+     "n": 15,
+     "positive": 15,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
-     "brier": 0.0016,
+     "brier": 0.0015,
      "auc": null,
      "recall": 1.0,
      "specificity": null,
      "calibration": [
       {
-       "n": 14,
-       "predicted": 0.961,
+       "n": 15,
+       "predicted": 0.962,
        "observed": 1
       }
      ]
     },
     "persistence": {
-     "n": 9,
-     "positive": 9,
+     "n": 10,
+     "positive": 10,
      "negative": 0,
-     "accuracy": 0.8889,
+     "accuracy": 0.9,
      "balanced_accuracy": null,
-     "brier": 0.1111,
+     "brier": 0.1,
      "auc": null,
-     "recall": 0.8889,
+     "recall": 0.9,
      "specificity": null,
      "calibration": [
       {
@@ -723,46 +723,46 @@
        "observed": 1
       },
       {
-       "n": 8,
+       "n": 9,
        "predicted": 1.0,
        "observed": 1
       }
      ]
     },
     "model_on_persistence_days": {
-     "n": 9,
-     "positive": 9,
+     "n": 10,
+     "positive": 10,
      "negative": 0,
      "accuracy": 1.0,
      "balanced_accuracy": null,
-     "brier": 0.0033,
+     "brier": 0.0031,
      "auc": null,
      "recall": 1.0,
      "specificity": null,
      "calibration": [
       {
-       "n": 9,
-       "predicted": 0.949,
+       "n": 10,
+       "predicted": 0.95,
        "observed": 1
       }
      ]
     }
    },
    "large_metrics": {
-    "n": 14,
-    "positive": 8,
+    "n": 15,
+    "positive": 9,
     "negative": 6,
-    "accuracy": 0.6429,
+    "accuracy": 0.6667,
     "balanced_accuracy": 0.5833,
-    "brier": 0.2561,
-    "auc": 0.5,
+    "brier": 0.2545,
+    "auc": 0.463,
     "recall": 1.0,
     "specificity": 0.1667,
     "calibration": [
      {
-      "n": 5,
-      "predicted": 0.505,
-      "observed": 0.6
+      "n": 6,
+      "predicted": 0.507,
+      "observed": 0.667
      },
      {
       "n": 9,
@@ -772,13 +772,13 @@
     ]
    },
    "large_baseline": {
-    "n": 14,
-    "positive": 8,
+    "n": 15,
+    "positive": 9,
     "negative": 6,
-    "accuracy": 0.4286,
+    "accuracy": 0.4,
     "balanced_accuracy": 0.5,
-    "brier": 0.2758,
-    "auc": 0.1458,
+    "brier": 0.2798,
+    "auc": 0.2407,
     "recall": 0.0,
     "specificity": 1.0,
     "calibration": [
@@ -788,19 +788,19 @@
       "observed": 1
      },
      {
-      "n": 13,
-      "predicted": 0.408,
-      "observed": 0.538
+      "n": 14,
+      "predicted": 0.409,
+      "observed": 0.571
      }
     ]
    },
-   "tier_exact_rate": 0.3571,
-   "tier_within1_rate": 0.4286,
-   "size_exact_rate": 0.3571,
+   "tier_exact_rate": 0.3333,
+   "tier_within1_rate": 0.4,
+   "size_exact_rate": 0.3333,
    "size_within1_rate": 1,
-   "size_correlation": -0.1667,
-   "visibility_mae_m": 4.2118,
-   "water_temp_mae_c": 1.2765,
+   "size_correlation": -0.1776,
+   "visibility_mae_m": 4.0556,
+   "water_temp_mae_c": 1.2944,
    "n_point_days": 0,
    "point_top3_hit_rate": null
   },
@@ -19609,6 +19609,354 @@
     "tier": "B",
     "tier_label": "◆◆ 青い海×中群",
     "shops_reporting": [
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "lead_days": 1,
+   "predicted": {
+    "seen_probability": 0.9732,
+    "large_probability": 0.5551,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.34,
+    "size_label": "中群(50前後)",
+    "count_est": 90,
+    "visibility_m": 17.4,
+    "water_temp": 19.5,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "C",
+    "tier_label": "◆ 中規模群",
+    "points": [
+     "zabu_ne",
+     "jab_ne",
+     "A_point"
+    ],
+    "avg_anomaly": 0.16,
+    "avg_current_kmh": 2.06,
+    "max_wave": 1.86,
+    "max_wind": 6.2,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [
+      "2026-12-22"
+     ],
+     "latest_date": "2026-12-22",
+     "age_days": 2.0
+    },
+    "score": 65.5
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.449,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 27
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.449
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.442
+     },
+     {
+      "point": "A_point",
+      "score": 0.436
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.975609756097561,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   },
+   "issued_at": "2026-12-23T10:32:31.866852+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": true,
+    "hammer_size": "large",
+    "size_num": 4,
+    "hammer_points": [],
+    "visibility_hi": 15.0,
+    "visibility": "10-15m",
+    "water_temp_mean": 20.5,
+    "water_temp": "20-21℃",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "shops_reporting": [
+     "290",
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "lead_days": 2,
+   "predicted": {
+    "seen_probability": 0.9655,
+    "large_probability": 0.5318,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.38,
+    "size_label": "中群(50前後)",
+    "count_est": 94,
+    "visibility_m": 13.8,
+    "water_temp": 18.8,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "jab_ne",
+     "zabu_ne",
+     "A_point"
+    ],
+    "avg_anomaly": -0.49,
+    "avg_current_kmh": 1.71,
+    "max_wave": 1.66,
+    "max_wind": 7.8,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 5.0
+    },
+    "score": 50.1
+   },
+   "recommendation": {
+    "best_point": "jab_ne",
+    "best_point_score": 0.449,
+    "best_point_evidence": {
+     "stats_key": "jab_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 0.981,
+      "n": 315
+     },
+     "month": {
+      "month": 12,
+      "rate": 1.0,
+      "n": 68
+     },
+     "flow": {
+      "flow": "up",
+      "rate": 0.9848,
+      "n": 66
+     }
+    },
+    "top3_points": [
+     {
+      "point": "jab_ne",
+      "score": 0.449
+     },
+     {
+      "point": "zabu_ne",
+      "score": 0.444
+     },
+     {
+      "point": "A_point",
+      "score": 0.422
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": null,
+    "seasonal_large": 0.42016806722689076
+   },
+   "issued_at": "2026-12-22T11:47:21.954933+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": true,
+    "hammer_size": "large",
+    "size_num": 4,
+    "hammer_points": [],
+    "visibility_hi": 15.0,
+    "visibility": "10-15m",
+    "water_temp_mean": 20.5,
+    "water_temp": "20-21℃",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "shops_reporting": [
+     "290",
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "lead_days": 3,
+   "predicted": {
+    "seen_probability": 0.9644,
+    "large_probability": 0.5756,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.42,
+    "size_label": "中群(50前後)",
+    "count_est": 98,
+    "visibility_m": 13.6,
+    "water_temp": 18.9,
+    "weather_risk": 0.0,
+    "sea_status": "海況基準内・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "zabu_ne",
+     "A_point",
+     "kita_ne"
+    ],
+    "avg_anomaly": -0.45,
+    "avg_current_kmh": 1.63,
+    "max_wave": 1.3,
+    "max_wind": 8.6,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 5.0
+    },
+    "score": 51.2
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.448,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 26
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.448
+     },
+     {
+      "point": "A_point",
+      "score": 0.441
+     },
+     {
+      "point": "kita_ne",
+      "score": 0.44
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": null,
+    "seasonal_large": 0.42016806722689076
+   },
+   "issued_at": "2026-12-21T09:33:54.816862+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": true,
+    "hammer_size": "large",
+    "size_num": 4,
+    "hammer_points": [],
+    "visibility_hi": 15.0,
+    "visibility": "10-15m",
+    "water_temp_mean": 20.5,
+    "water_temp": "20-21℃",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "shops_reporting": [
+     "290",
+     "hammers"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "lead_days": 4,
+   "predicted": {
+    "seen_probability": 0.9632,
+    "large_probability": 0.5191,
+    "probability_note": "既知ラベルで学習した目撃確率。観測バイアスあり。校正は検証ページを参照。",
+    "size_num": 3.35,
+    "size_label": "中群(50前後)",
+    "count_est": 92,
+    "visibility_m": 13.6,
+    "water_temp": 18.9,
+    "weather_risk": 0.5,
+    "sea_status": "海況注意・出航判断は現地確認",
+    "tier": "D",
+    "tier_label": "△ 単体〜小群",
+    "points": [
+     "zabu_ne",
+     "jab_ne",
+     "A_point"
+    ],
+    "avg_anomaly": -0.38,
+    "avg_current_kmh": 1.47,
+    "max_wave": 1.56,
+    "max_wind": 8.7,
+    "diveable": true,
+    "observation_basis": {
+     "recent_dates": [],
+     "latest_date": "2026-12-19",
+     "age_days": 5.0
+    },
+    "score": 50.0
+   },
+   "recommendation": {
+    "best_point": "zabu_ne",
+    "best_point_score": 0.449,
+    "best_point_evidence": {
+     "stats_key": "zabu_ne",
+     "tide_name": {
+      "name": "大潮",
+      "rate": 1.0,
+      "n": 26
+     }
+    },
+    "top3_points": [
+     {
+      "point": "zabu_ne",
+      "score": 0.449
+     },
+     {
+      "point": "jab_ne",
+      "score": 0.442
+     },
+     {
+      "point": "A_point",
+      "score": 0.437
+     }
+    ]
+   },
+   "baselines": {
+    "always_seen": 1.0,
+    "seasonal": 0.9754098360655737,
+    "persistence": 1.0,
+    "seasonal_large": 0.42016806722689076
+   },
+   "issued_at": "2026-12-20T08:57:27.506162+09:00",
+   "model_version": "2026-11-fresh-inputs-v2",
+   "actual": {
+    "hammer_seen": true,
+    "hammer_size": "large",
+    "size_num": 4,
+    "hammer_points": [],
+    "visibility_hi": 15.0,
+    "visibility": "10-15m",
+    "water_temp_mean": 20.5,
+    "water_temp": "20-21℃",
+    "tier": "A",
+    "tier_label": "◆◆ 大群",
+    "shops_reporting": [
+     "290",
      "hammers"
     ]
    }
