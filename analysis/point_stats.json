@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T10:30:07.562360+09:00",
+ "generated_at": "2026-12-26T10:27:15.040277+09:00",
  "source": "data/dive_logs_structured_full.json",
- "n_known_articles": 2449,
+ "n_known_articles": 2450,
  "n_unknown_articles": 931,
  "definition": "P(article reports a sighting | explicitly visited point, known seen label). Unknown excluded. Multi-point articles do not confirm the exact sighting location.",
- "n_articles_used": 3380,
+ "n_articles_used": 3381,
  "baseline_rate": 0.9641,
  "alias_table": {
   "kame_ne": [
@@ -82,10 +82,10 @@
  "points": {
   "kame_ne": {
    "overall": {
-    "n": 2147,
-    "seen": 2069,
+    "n": 2148,
+    "seen": 2070,
     "unknown": 729,
-    "total": 2876,
+    "total": 2877,
     "rate": 0.9637,
     "reliable": true
    },
@@ -99,10 +99,10 @@
      "reliable": true
     },
     "大潮": {
-     "n": 662,
-     "seen": 643,
+     "n": 663,
+     "seen": 644,
      "unknown": 208,
-     "total": 870,
+     "total": 871,
      "rate": 0.9713,
      "reliable": true
     },
@@ -157,11 +157,11 @@
      "reliable": true
     },
     "12": {
-     "n": 100,
-     "seen": 95,
+     "n": 101,
+     "seen": 96,
      "unknown": 37,
-     "total": 137,
-     "rate": 0.95,
+     "total": 138,
+     "rate": 0.9505,
      "reliable": true
     },
     "2": {
@@ -231,10 +231,10 @@
    },
    "by_flow": {
     "down": {
-     "n": 1100,
-     "seen": 1079,
+     "n": 1101,
+     "seen": 1080,
      "unknown": 264,
-     "total": 1364,
+     "total": 1365,
      "rate": 0.9809,
      "reliable": true
     },
@@ -257,11 +257,11 @@
      "reliable": true
     },
     "nNLM": {
-     "n": 428,
-     "seen": 392,
+     "n": 429,
+     "seen": 393,
      "unknown": 156,
-     "total": 584,
-     "rate": 0.9159,
+     "total": 585,
+     "rate": 0.9161,
      "reliable": true
     },
     "oNLM": {
