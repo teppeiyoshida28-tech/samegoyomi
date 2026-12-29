@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-28T10:29:57+09:00",
-  "expires_at": "2026-12-29T22:29:57+09:00",
+  "retrieved_at": "2026-12-29T12:50:34+09:00",
+  "expires_at": "2026-12-31T00:50:34+09:00",
   "status": "partial",
   "source": {
     "provider": "Open-Meteo",
@@ -28,150 +28,6 @@
   },
   "hourly": [
     {
-      "time": "2026-12-28T00:00+09:00",
-      "current_velocity_kmh": 2.8,
-      "current_direction": 72.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T01:00+09:00",
-      "current_velocity_kmh": 2.8,
-      "current_direction": 72.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T02:00+09:00",
-      "current_velocity_kmh": 2.4,
-      "current_direction": 73.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T03:00+09:00",
-      "current_velocity_kmh": 2.0,
-      "current_direction": 80.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T04:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 90.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T05:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 101.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T06:00+09:00",
-      "current_velocity_kmh": 0.6,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T07:00+09:00",
-      "current_velocity_kmh": 0.4,
-      "current_direction": 117.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T08:00+09:00",
-      "current_velocity_kmh": 0.6,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T09:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 79.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T10:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 74.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T11:00+09:00",
-      "current_velocity_kmh": 1.7,
-      "current_direction": 72.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T12:00+09:00",
-      "current_velocity_kmh": 2.1,
-      "current_direction": 70.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T13:00+09:00",
-      "current_velocity_kmh": 2.1,
-      "current_direction": 70.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T14:00+09:00",
-      "current_velocity_kmh": 2.1,
-      "current_direction": 75.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T15:00+09:00",
-      "current_velocity_kmh": 1.8,
-      "current_direction": 79.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T16:00+09:00",
-      "current_velocity_kmh": 1.4,
-      "current_direction": 90.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T17:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T18:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 112.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T19:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 112.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T20:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T21:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T22:00+09:00",
-      "current_velocity_kmh": 2.0,
-      "current_direction": 85.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-28T23:00+09:00",
-      "current_velocity_kmh": 2.4,
-      "current_direction": 77.0,
-      "status": "available"
-    },
-    {
       "time": "2026-12-29T00:00+09:00",
       "current_velocity_kmh": 2.8,
       "current_direction": 75.0,
@@ -197,8 +53,8 @@
     },
     {
       "time": "2026-12-29T04:00+09:00",
-      "current_velocity_kmh": 2.0,
-      "current_direction": 85.0,
+      "current_velocity_kmh": 1.8,
+      "current_direction": 84.0,
       "status": "available"
     },
     {
@@ -209,20 +65,20 @@
     },
     {
       "time": "2026-12-29T06:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
       "time": "2026-12-29T07:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 0.6,
+      "current_direction": 124.0,
       "status": "available"
     },
     {
       "time": "2026-12-29T08:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 0.6,
+      "current_direction": 124.0,
       "status": "available"
     },
     {
@@ -275,44 +131,44 @@
     },
     {
       "time": "2026-12-29T17:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 98.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-29T18:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 112.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-29T19:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 112.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-29T20:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 112.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-29T21:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-29T22:00+09:00",
       "current_velocity_kmh": 1.5,
       "current_direction": 97.0,
       "status": "available"
     },
     {
+      "time": "2026-12-29T18:00+09:00",
+      "current_velocity_kmh": 1.4,
+      "current_direction": 113.0,
+      "status": "available"
+    },
+    {
+      "time": "2026-12-29T19:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
+      "status": "available"
+    },
+    {
+      "time": "2026-12-29T20:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
+      "status": "available"
+    },
+    {
+      "time": "2026-12-29T21:00+09:00",
+      "current_velocity_kmh": 1.4,
+      "current_direction": 113.0,
+      "status": "available"
+    },
+    {
+      "time": "2026-12-29T22:00+09:00",
+      "current_velocity_kmh": 1.7,
+      "current_direction": 103.0,
+      "status": "available"
+    },
+    {
       "time": "2026-12-29T23:00+09:00",
       "current_velocity_kmh": 2.0,
-      "current_direction": 85.0,
+      "current_direction": 90.0,
       "status": "available"
     },
     {
@@ -347,32 +203,32 @@
     },
     {
       "time": "2026-12-30T05:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 99.0,
+      "current_velocity_kmh": 1.3,
+      "current_direction": 98.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T06:00+09:00",
-      "current_velocity_kmh": 0.5,
-      "current_direction": 135.0,
+      "current_velocity_kmh": 0.6,
+      "current_direction": 124.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T07:00+09:00",
       "current_velocity_kmh": 0.4,
-      "current_direction": 180.0,
+      "current_direction": 153.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T08:00+09:00",
-      "current_velocity_kmh": 0.5,
-      "current_direction": 225.0,
+      "current_velocity_kmh": 0.4,
+      "current_direction": 207.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T09:00+09:00",
-      "current_velocity_kmh": 0.4,
-      "current_direction": 243.0,
+      "current_velocity_kmh": 0.5,
+      "current_direction": 225.0,
       "status": "available"
     },
     {
@@ -401,8 +257,8 @@
     },
     {
       "time": "2026-12-30T14:00+09:00",
-      "current_velocity_kmh": 1.4,
-      "current_direction": 40.0,
+      "current_velocity_kmh": 1.3,
+      "current_direction": 34.0,
       "status": "available"
     },
     {
@@ -431,146 +287,146 @@
     },
     {
       "time": "2026-12-30T19:00+09:00",
-      "current_velocity_kmh": 0.3,
+      "current_velocity_kmh": 0.5,
       "current_direction": 45.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T20:00+09:00",
-      "current_velocity_kmh": 0.0,
+      "current_velocity_kmh": 0.2,
       "current_direction": 90.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T21:00+09:00",
-      "current_velocity_kmh": 0.0,
+      "current_velocity_kmh": 0.2,
       "current_direction": 90.0,
       "status": "available"
     },
     {
       "time": "2026-12-30T22:00+09:00",
-      "current_velocity_kmh": 0.0,
-      "current_direction": 90.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-30T23:00+09:00",
-      "current_velocity_kmh": 0.4,
-      "current_direction": 63.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-31T00:00+09:00",
       "current_velocity_kmh": 0.6,
       "current_direction": 72.0,
       "status": "available"
     },
     {
+      "time": "2026-12-30T23:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 76.0,
+      "status": "available"
+    },
+    {
+      "time": "2026-12-31T00:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 68.0,
+      "status": "available"
+    },
+    {
       "time": "2026-12-31T01:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 63.0,
+      "current_velocity_kmh": 1.1,
+      "current_direction": 72.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T02:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 68.0,
+      "current_velocity_kmh": 1.1,
+      "current_direction": 72.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T03:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 68.0,
+      "current_velocity_kmh": 1.1,
+      "current_direction": 72.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T04:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 63.0,
+      "current_velocity_kmh": 1.1,
+      "current_direction": 72.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T05:00+09:00",
-      "current_velocity_kmh": 0.4,
+      "current_velocity_kmh": 0.8,
       "current_direction": 63.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T06:00+09:00",
-      "current_velocity_kmh": 0.2,
-      "current_direction": 180.0,
+      "current_velocity_kmh": 0.4,
+      "current_direction": 90.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T07:00+09:00",
-      "current_velocity_kmh": 0.4,
-      "current_direction": 243.0,
+      "current_velocity_kmh": 0.0,
+      "current_direction": 90.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T08:00+09:00",
-      "current_velocity_kmh": 0.6,
-      "current_direction": 236.0,
+      "current_velocity_kmh": 0.3,
+      "current_direction": 225.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T09:00+09:00",
-      "current_velocity_kmh": 0.8,
+      "current_velocity_kmh": 0.4,
       "current_direction": 243.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T10:00+09:00",
-      "current_velocity_kmh": 0.7,
-      "current_direction": 256.0,
+      "current_velocity_kmh": 0.4,
+      "current_direction": 243.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T11:00+09:00",
-      "current_velocity_kmh": 0.6,
-      "current_direction": 252.0,
+      "current_velocity_kmh": 0.3,
+      "current_direction": 315.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T12:00+09:00",
-      "current_velocity_kmh": 0.2,
-      "current_direction": 270.0,
-      "status": "available"
-    },
-    {
-      "time": "2026-12-31T13:00+09:00",
       "current_velocity_kmh": 0.4,
       "current_direction": 27.0,
       "status": "available"
     },
     {
-      "time": "2026-12-31T14:00+09:00",
+      "time": "2026-12-31T13:00+09:00",
       "current_velocity_kmh": 0.6,
       "current_direction": 34.0,
       "status": "available"
     },
     {
-      "time": "2026-12-31T15:00+09:00",
+      "time": "2026-12-31T14:00+09:00",
       "current_velocity_kmh": 1.0,
       "current_direction": 45.0,
+      "status": "available"
+    },
+    {
+      "time": "2026-12-31T15:00+09:00",
+      "current_velocity_kmh": 1.2,
+      "current_direction": 51.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T16:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 45.0,
+      "current_velocity_kmh": 1.2,
+      "current_direction": 51.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T17:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 45.0,
+      "current_velocity_kmh": 1.2,
+      "current_direction": 51.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T18:00+09:00",
-      "current_velocity_kmh": 0.6,
-      "current_direction": 56.0,
+      "current_velocity_kmh": 0.8,
+      "current_direction": 63.0,
       "status": "available"
     },
     {
@@ -593,13 +449,13 @@
     },
     {
       "time": "2026-12-31T22:00+09:00",
-      "current_velocity_kmh": 0.4,
+      "current_velocity_kmh": 0.5,
       "current_direction": 0.0,
       "status": "available"
     },
     {
       "time": "2026-12-31T23:00+09:00",
-      "current_velocity_kmh": 0.7,
+      "current_velocity_kmh": 0.9,
       "current_direction": 0.0,
       "status": "available"
     },
@@ -612,217 +468,217 @@
     {
       "time": "2027-01-01T01:00+09:00",
       "current_velocity_kmh": 1.5,
-      "current_direction": 30.0,
+      "current_direction": 36.0,
       "status": "available"
     },
     {
       "time": "2027-01-01T02:00+09:00",
-      "current_velocity_kmh": 1.8,
-      "current_direction": 37.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T03:00+09:00",
       "current_velocity_kmh": 1.9,
       "current_direction": 41.0,
       "status": "available"
     },
     {
+      "time": "2027-01-01T03:00+09:00",
+      "current_velocity_kmh": 2.3,
+      "current_direction": 51.0,
+      "status": "available"
+    },
+    {
       "time": "2027-01-01T04:00+09:00",
-      "current_velocity_kmh": 2.2,
-      "current_direction": 48.0,
+      "current_velocity_kmh": 2.4,
+      "current_direction": 63.0,
       "status": "available"
     },
     {
       "time": "2027-01-01T05:00+09:00",
-      "current_velocity_kmh": 2.1,
-      "current_direction": 59.0,
+      "current_velocity_kmh": 2.3,
+      "current_direction": 72.0,
       "status": "available"
     },
     {
       "time": "2027-01-01T06:00+09:00",
-      "current_velocity_kmh": 1.9,
-      "current_direction": 68.0,
+      "current_velocity_kmh": 2.2,
+      "current_direction": 81.0,
       "status": "available"
     },
     {
       "time": "2027-01-01T07:00+09:00",
-      "current_velocity_kmh": 2.0,
-      "current_direction": 80.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T08:00+09:00",
-      "current_velocity_kmh": 2.0,
+      "current_velocity_kmh": 2.2,
       "current_direction": 90.0,
       "status": "available"
     },
     {
-      "time": "2027-01-01T09:00+09:00",
+      "time": "2027-01-01T08:00+09:00",
       "current_velocity_kmh": 1.8,
       "current_direction": 101.0,
       "status": "available"
     },
     {
-      "time": "2027-01-01T10:00+09:00",
-      "current_velocity_kmh": 2.1,
-      "current_direction": 105.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T11:00+09:00",
-      "current_velocity_kmh": 2.1,
-      "current_direction": 105.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T12:00+09:00",
-      "current_velocity_kmh": 2.2,
-      "current_direction": 104.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T13:00+09:00",
-      "current_velocity_kmh": 2.6,
-      "current_direction": 102.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T14:00+09:00",
-      "current_velocity_kmh": 2.5,
-      "current_direction": 98.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T15:00+09:00",
-      "current_velocity_kmh": 2.9,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T16:00+09:00",
-      "current_velocity_kmh": 2.9,
-      "current_direction": 94.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T17:00+09:00",
-      "current_velocity_kmh": 2.9,
-      "current_direction": 94.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T18:00+09:00",
-      "current_velocity_kmh": 2.9,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T19:00+09:00",
-      "current_velocity_kmh": 2.5,
-      "current_direction": 98.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T20:00+09:00",
-      "current_velocity_kmh": 2.3,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-01T21:00+09:00",
+      "time": "2027-01-01T09:00+09:00",
       "current_velocity_kmh": 1.9,
       "current_direction": 112.0,
       "status": "available"
     },
     {
+      "time": "2027-01-01T10:00+09:00",
+      "current_velocity_kmh": 1.9,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T11:00+09:00",
+      "current_velocity_kmh": 2.3,
+      "current_direction": 108.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T12:00+09:00",
+      "current_velocity_kmh": 2.4,
+      "current_direction": 107.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T13:00+09:00",
+      "current_velocity_kmh": 2.4,
+      "current_direction": 107.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T14:00+09:00",
+      "current_velocity_kmh": 2.7,
+      "current_direction": 98.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T15:00+09:00",
+      "current_velocity_kmh": 2.7,
+      "current_direction": 98.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T16:00+09:00",
+      "current_velocity_kmh": 2.7,
+      "current_direction": 98.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T17:00+09:00",
+      "current_velocity_kmh": 2.7,
+      "current_direction": 98.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T18:00+09:00",
+      "current_velocity_kmh": 2.5,
+      "current_direction": 98.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T19:00+09:00",
+      "current_velocity_kmh": 2.2,
+      "current_direction": 99.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T20:00+09:00",
+      "current_velocity_kmh": 1.9,
+      "current_direction": 107.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-01T21:00+09:00",
+      "current_velocity_kmh": 1.4,
+      "current_direction": 113.0,
+      "status": "available"
+    },
+    {
       "time": "2027-01-01T22:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
       "status": "available"
     },
     {
       "time": "2027-01-01T23:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 120.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T00:00+09:00",
-      "current_velocity_kmh": 1.4,
-      "current_direction": 113.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T01:00+09:00",
-      "current_velocity_kmh": 1.4,
-      "current_direction": 113.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T02:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 104.0,
+      "current_velocity_kmh": 0.9,
+      "current_direction": 90.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T03:00+09:00",
-      "current_velocity_kmh": 1.4,
+      "current_velocity_kmh": 1.3,
       "current_direction": 90.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T04:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 90.0,
+      "current_velocity_kmh": 1.3,
+      "current_direction": 82.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T05:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 90.0,
+      "current_velocity_kmh": 1.3,
+      "current_direction": 82.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T06:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 96.0,
+      "current_velocity_kmh": 1.3,
+      "current_direction": 82.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T07:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-02T08:00+09:00",
       "current_velocity_kmh": 1.3,
       "current_direction": 98.0,
       "status": "available"
     },
     {
+      "time": "2027-01-02T08:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 108.0,
+      "status": "available"
+    },
+    {
       "time": "2027-01-02T09:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T10:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T11:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T12:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
       "status": "available"
     },
     {
@@ -834,7 +690,7 @@
     {
       "time": "2027-01-02T14:00+09:00",
       "current_velocity_kmh": 1.3,
-      "current_direction": 90.0,
+      "current_direction": 98.0,
       "status": "available"
     },
     {
@@ -864,229 +720,229 @@
     {
       "time": "2027-01-02T19:00+09:00",
       "current_velocity_kmh": 2.2,
-      "current_direction": 81.0,
+      "current_direction": 85.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T20:00+09:00",
-      "current_velocity_kmh": 2.2,
+      "current_velocity_kmh": 2.0,
       "current_direction": 85.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T21:00+09:00",
-      "current_velocity_kmh": 2.0,
-      "current_direction": 95.0,
+      "current_velocity_kmh": 1.8,
+      "current_direction": 96.0,
       "status": "available"
     },
     {
       "time": "2027-01-02T22:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 96.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-02T23:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T00:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T01:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T02:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T03:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T04:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T05:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T06:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T07:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 98.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T08:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 99.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T09:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T10:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 153.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T11:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 153.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T12:00+09:00",
-      "current_velocity_kmh": 0.7,
-      "current_direction": 166.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T13:00+09:00",
-      "current_velocity_kmh": 0.7,
-      "current_direction": 166.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T14:00+09:00",
-      "current_velocity_kmh": 0.6,
-      "current_direction": 146.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T15:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 117.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T16:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 99.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T17:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T18:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 84.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T19:00+09:00",
-      "current_velocity_kmh": 1.8,
-      "current_direction": 84.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T20:00+09:00",
-      "current_velocity_kmh": 1.8,
-      "current_direction": 84.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T21:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 96.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-03T22:00+09:00",
       "current_velocity_kmh": 1.5,
       "current_direction": 104.0,
       "status": "available"
     },
     {
-      "time": "2027-01-03T23:00+09:00",
-      "current_velocity_kmh": 1.2,
+      "time": "2027-01-02T23:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 108.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T00:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T01:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T02:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T03:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T04:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 99.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T05:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 99.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T06:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T07:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T08:00+09:00",
+      "current_velocity_kmh": 0.6,
+      "current_direction": 124.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T09:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 153.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T10:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 180.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T11:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 194.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T12:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 194.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T13:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 194.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T14:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 180.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T15:00+09:00",
+      "current_velocity_kmh": 0.6,
+      "current_direction": 146.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T16:00+09:00",
+      "current_velocity_kmh": 0.8,
       "current_direction": 117.0,
       "status": "available"
     },
     {
+      "time": "2027-01-03T17:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 90.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T18:00+09:00",
+      "current_velocity_kmh": 1.4,
+      "current_direction": 90.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T19:00+09:00",
+      "current_velocity_kmh": 1.6,
+      "current_direction": 90.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T20:00+09:00",
+      "current_velocity_kmh": 1.6,
+      "current_direction": 90.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T21:00+09:00",
+      "current_velocity_kmh": 1.5,
+      "current_direction": 104.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T22:00+09:00",
+      "current_velocity_kmh": 1.4,
+      "current_direction": 113.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-03T23:00+09:00",
+      "current_velocity_kmh": 1.3,
+      "current_direction": 124.0,
+      "status": "available"
+    },
+    {
       "time": "2027-01-04T00:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 135.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T01:00+09:00",
       "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_direction": 143.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T02:00+09:00",
       "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_direction": 143.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T03:00+09:00",
       "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_direction": 143.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T04:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T05:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T06:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 99.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T07:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 99.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T08:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
@@ -1121,8 +977,8 @@
     },
     {
       "time": "2027-01-04T14:00+09:00",
-      "current_velocity_kmh": 0.8,
-      "current_direction": 153.0,
+      "current_velocity_kmh": 0.6,
+      "current_direction": 146.0,
       "status": "available"
     },
     {
@@ -1134,7 +990,7 @@
     {
       "time": "2027-01-04T16:00+09:00",
       "current_velocity_kmh": 1.1,
-      "current_direction": 90.0,
+      "current_direction": 99.0,
       "status": "available"
     },
     {
@@ -1146,181 +1002,181 @@
     {
       "time": "2027-01-04T18:00+09:00",
       "current_velocity_kmh": 1.8,
-      "current_direction": 79.0,
+      "current_direction": 84.0,
       "status": "available"
     },
     {
       "time": "2027-01-04T19:00+09:00",
       "current_velocity_kmh": 2.2,
-      "current_direction": 76.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-04T20:00+09:00",
-      "current_velocity_kmh": 2.4,
-      "current_direction": 77.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-04T21:00+09:00",
-      "current_velocity_kmh": 2.4,
       "current_direction": 81.0,
       "status": "available"
     },
     {
-      "time": "2027-01-04T22:00+09:00",
+      "time": "2027-01-04T20:00+09:00",
       "current_velocity_kmh": 2.2,
-      "current_direction": 85.0,
+      "current_direction": 81.0,
       "status": "available"
     },
     {
-      "time": "2027-01-04T23:00+09:00",
-      "current_velocity_kmh": 1.8,
-      "current_direction": 96.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T00:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 104.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T01:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T02:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T03:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T04:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T05:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T06:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 104.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T07:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T08:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 97.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T09:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 104.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T10:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T11:00+09:00",
-      "current_velocity_kmh": 1.1,
-      "current_direction": 108.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T12:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 135.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T13:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 135.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T14:00+09:00",
-      "current_velocity_kmh": 0.9,
-      "current_direction": 127.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T15:00+09:00",
-      "current_velocity_kmh": 1.0,
-      "current_direction": 121.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T16:00+09:00",
-      "current_velocity_kmh": 1.3,
-      "current_direction": 106.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T17:00+09:00",
-      "current_velocity_kmh": 1.6,
-      "current_direction": 96.0,
-      "status": "available"
-    },
-    {
-      "time": "2027-01-05T18:00+09:00",
+      "time": "2027-01-04T21:00+09:00",
       "current_velocity_kmh": 2.0,
       "current_direction": 85.0,
       "status": "available"
     },
     {
+      "time": "2027-01-04T22:00+09:00",
+      "current_velocity_kmh": 1.8,
+      "current_direction": 96.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-04T23:00+09:00",
+      "current_velocity_kmh": 1.5,
+      "current_direction": 104.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T00:00+09:00",
+      "current_velocity_kmh": 1.2,
+      "current_direction": 117.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T01:00+09:00",
+      "current_velocity_kmh": 0.9,
+      "current_direction": 127.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T02:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T03:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T04:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T05:00+09:00",
+      "current_velocity_kmh": 0.6,
+      "current_direction": 124.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T06:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T07:00+09:00",
+      "current_velocity_kmh": 0.9,
+      "current_direction": 101.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T08:00+09:00",
+      "current_velocity_kmh": 0.9,
+      "current_direction": 101.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T09:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T10:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 117.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T11:00+09:00",
+      "current_velocity_kmh": 0.5,
+      "current_direction": 135.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T12:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 153.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T13:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 153.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T14:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 153.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T15:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 135.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T16:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T17:00+09:00",
+      "current_velocity_kmh": 1.5,
+      "current_direction": 97.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-05T18:00+09:00",
+      "current_velocity_kmh": 1.8,
+      "current_direction": 84.0,
+      "status": "available"
+    },
+    {
       "time": "2027-01-05T19:00+09:00",
-      "current_velocity_kmh": 2.4,
+      "current_velocity_kmh": 2.2,
       "current_direction": 81.0,
       "status": "available"
     },
     {
       "time": "2027-01-05T20:00+09:00",
-      "current_velocity_kmh": 2.7,
+      "current_velocity_kmh": 2.5,
       "current_direction": 82.0,
       "status": "available"
     },
     {
       "time": "2027-01-05T21:00+09:00",
-      "current_velocity_kmh": 2.7,
+      "current_velocity_kmh": 2.5,
       "current_direction": 82.0,
       "status": "available"
     },
     {
       "time": "2027-01-05T22:00+09:00",
-      "current_velocity_kmh": 2.7,
-      "current_direction": 82.0,
+      "current_velocity_kmh": 2.4,
+      "current_direction": 81.0,
       "status": "available"
     },
     {
       "time": "2027-01-05T23:00+09:00",
-      "current_velocity_kmh": 2.3,
-      "current_direction": 86.0,
+      "current_velocity_kmh": 2.2,
+      "current_direction": 85.0,
       "status": "available"
     },
     {
@@ -1332,42 +1188,42 @@
     {
       "time": "2027-01-06T01:00+09:00",
       "current_velocity_kmh": 1.5,
-      "current_direction": 104.0,
+      "current_direction": 111.0,
       "status": "available"
     },
     {
       "time": "2027-01-06T02:00+09:00",
-      "current_velocity_kmh": 1.4,
-      "current_direction": 113.0,
+      "current_velocity_kmh": 1.2,
+      "current_direction": 117.0,
       "status": "available"
     },
     {
       "time": "2027-01-06T03:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
       "status": "available"
     },
     {
       "time": "2027-01-06T04:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
       "status": "available"
     },
     {
       "time": "2027-01-06T05:00+09:00",
-      "current_velocity_kmh": 1.2,
-      "current_direction": 117.0,
+      "current_velocity_kmh": 1.0,
+      "current_direction": 112.0,
       "status": "available"
     },
     {
       "time": "2027-01-06T06:00+09:00",
-      "current_velocity_kmh": 1.5,
-      "current_direction": 104.0,
+      "current_velocity_kmh": 1.3,
+      "current_direction": 106.0,
       "status": "available"
     },
     {
       "time": "2027-01-06T07:00+09:00",
-      "current_velocity_kmh": 1.6,
+      "current_velocity_kmh": 1.4,
       "current_direction": 90.0,
       "status": "available"
     },
@@ -1379,98 +1235,242 @@
     },
     {
       "time": "2027-01-06T09:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 1.6,
+      "current_direction": 90.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T10:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 1.4,
+      "current_direction": 90.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T11:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 1.3,
+      "current_direction": 106.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T12:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 1.1,
+      "current_direction": 108.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T13:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 0.9,
+      "current_direction": 127.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T14:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 0.9,
+      "current_direction": 127.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T15:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 0.9,
+      "current_direction": 127.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T16:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 1.1,
+      "current_direction": 108.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T17:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 1.5,
+      "current_direction": 97.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T18:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 2.0,
+      "current_direction": 85.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T19:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 2.4,
+      "current_direction": 81.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T20:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 2.8,
+      "current_direction": 79.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T21:00+09:00",
-      "current_velocity_kmh": null,
-      "current_direction": null,
-      "status": "missing"
+      "current_velocity_kmh": 2.9,
+      "current_direction": 79.0,
+      "status": "available"
     },
     {
       "time": "2027-01-06T22:00+09:00",
+      "current_velocity_kmh": 2.9,
+      "current_direction": 79.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-06T23:00+09:00",
+      "current_velocity_kmh": 2.5,
+      "current_direction": 82.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T00:00+09:00",
+      "current_velocity_kmh": 2.2,
+      "current_direction": 90.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T01:00+09:00",
+      "current_velocity_kmh": 1.7,
+      "current_direction": 103.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T02:00+09:00",
+      "current_velocity_kmh": 1.4,
+      "current_direction": 113.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T03:00+09:00",
+      "current_velocity_kmh": 1.0,
+      "current_direction": 121.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T04:00+09:00",
+      "current_velocity_kmh": 0.9,
+      "current_direction": 127.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T05:00+09:00",
+      "current_velocity_kmh": 0.8,
+      "current_direction": 117.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T06:00+09:00",
+      "current_velocity_kmh": 0.7,
+      "current_direction": 104.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T07:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 81.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T08:00+09:00",
+      "current_velocity_kmh": 1.1,
+      "current_direction": 72.0,
+      "status": "available"
+    },
+    {
+      "time": "2027-01-07T09:00+09:00",
       "current_velocity_kmh": null,
       "current_direction": null,
       "status": "missing"
     },
     {
-      "time": "2027-01-06T23:00+09:00",
+      "time": "2027-01-07T10:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T11:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T12:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T13:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T14:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T15:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T16:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T17:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T18:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T19:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T20:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T21:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T22:00+09:00",
+      "current_velocity_kmh": null,
+      "current_direction": null,
+      "status": "missing"
+    },
+    {
+      "time": "2027-01-07T23:00+09:00",
       "current_velocity_kmh": null,
       "current_direction": null,
       "status": "missing"
     }
   ],
   "coverage": {
-    "start": "2026-12-28T00:00+09:00",
-    "end": "2027-01-06T23:00+09:00",
-    "last_valid_time": "2027-01-06T08:00+09:00"
+    "start": "2026-12-29T00:00+09:00",
+    "end": "2027-01-07T23:00+09:00",
+    "last_valid_time": "2027-01-07T08:00+09:00"
   }
 }
