@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T12:50:33.275364+09:00",
+  "generated_at": "2026-12-30T11:00:52.142171+09:00",
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
-  "n_days": 185,
+  "n_days": 184,
   "window_days": 365,
   "entries": [
     {
@@ -227,6 +227,17 @@
       "large_rate": 0.5
     },
     {
+      "phase": "長潮",
+      "days": 23,
+      "seen_days": 21,
+      "encounter_rate": 0.9130434782608695,
+      "avg_size": 3.217391304347826,
+      "n_known_size": 23,
+      "weighted_size": 2.89,
+      "large_days": 11,
+      "large_rate": 0.478
+    },
+    {
       "phase": "中潮",
       "days": 60,
       "seen_days": 57,
@@ -236,17 +247,6 @@
       "weighted_size": 2.87,
       "large_days": 27,
       "large_rate": 0.45
-    },
-    {
-      "phase": "長潮",
-      "days": 24,
-      "seen_days": 22,
-      "encounter_rate": 0.9166666666666666,
-      "avg_size": 3.2083333333333335,
-      "n_known_size": 24,
-      "weighted_size": 2.86,
-      "large_days": 11,
-      "large_rate": 0.458
     }
   ]
 }
