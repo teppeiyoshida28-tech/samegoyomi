@@ -1,31 +1,9 @@
 {
-  "generated_at": "2026-12-30T11:00:52.142171+09:00",
+  "generated_at": "2026-12-31T10:49:05.309253+09:00",
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
-  "n_days": 184,
+  "n_days": 186,
   "window_days": 365,
   "entries": [
-    {
-      "date": "2026-11-13",
-      "moon_age": 3.1,
-      "phase": "中潮",
-      "seen": true,
-      "size": "single",
-      "size_num": 1,
-      "vis_hi": 25.0,
-      "wt_hi": 22.0,
-      "tropical_count": 2
-    },
-    {
-      "date": "2026-11-14",
-      "moon_age": 4.1,
-      "phase": "中潮",
-      "seen": true,
-      "size": "medium",
-      "size_num": 3,
-      "vis_hi": 10.0,
-      "wt_hi": 21.0,
-      "tropical_count": 2
-    },
     {
       "date": "2026-11-15",
       "moon_age": 5.1,
@@ -179,6 +157,28 @@
       "vis_hi": 15.0,
       "wt_hi": 21.0,
       "tropical_count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "moon_age": 20.6,
+      "phase": "中潮",
+      "seen": true,
+      "size": null,
+      "size_num": null,
+      "vis_hi": 8.0,
+      "wt_hi": 18.0,
+      "tropical_count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "moon_age": 21.6,
+      "phase": "中潮",
+      "seen": true,
+      "size": "large",
+      "size_num": 4,
+      "vis_hi": null,
+      "wt_hi": null,
+      "tropical_count": 0
     }
   ],
   "phase_summary": [
@@ -227,6 +227,17 @@
       "large_rate": 0.5
     },
     {
+      "phase": "中潮",
+      "days": 62,
+      "seen_days": 59,
+      "encounter_rate": 0.9516129032258065,
+      "avg_size": 3.262295081967213,
+      "n_known_size": 61,
+      "weighted_size": 2.89,
+      "large_days": 28,
+      "large_rate": 0.459
+    },
+    {
       "phase": "長潮",
       "days": 23,
       "seen_days": 21,
@@ -236,17 +247,6 @@
       "weighted_size": 2.89,
       "large_days": 11,
       "large_rate": 0.478
-    },
-    {
-      "phase": "中潮",
-      "days": 60,
-      "seen_days": 57,
-      "encounter_rate": 0.95,
-      "avg_size": 3.25,
-      "n_known_size": 60,
-      "weighted_size": 2.87,
-      "large_days": 27,
-      "large_rate": 0.45
     }
   ]
 }
