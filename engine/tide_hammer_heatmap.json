@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T10:58:38.919816+09:00",
+  "generated_at": "2027-01-02T11:06:24.838141+09:00",
   "observation_bias_note": "ショップによる行先・時間の選択、透明度による発見率、記事の記載頻度に偏りがあります。目撃率は自然界の出現確率ではありません。無言及・規模不明・地点不明は未知として扱います。",
-  "n_days": 186,
+  "n_days": 185,
   "window_days": 365,
   "entries": [
     {
@@ -205,17 +205,6 @@
       "large_rate": 0.619
     },
     {
-      "phase": "若潮",
-      "days": 20,
-      "seen_days": 19,
-      "encounter_rate": 0.95,
-      "avg_size": 3.3,
-      "n_known_size": 20,
-      "weighted_size": 2.92,
-      "large_days": 9,
-      "large_rate": 0.45
-    },
-    {
       "phase": "新月大潮",
       "days": 26,
       "seen_days": 24,
@@ -247,6 +236,17 @@
       "weighted_size": 2.89,
       "large_days": 11,
       "large_rate": 0.478
+    },
+    {
+      "phase": "若潮",
+      "days": 19,
+      "seen_days": 18,
+      "encounter_rate": 0.9473684210526315,
+      "avg_size": 3.263157894736842,
+      "n_known_size": 19,
+      "weighted_size": 2.87,
+      "large_days": 8,
+      "large_rate": 0.421
     }
   ]
 }
